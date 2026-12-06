@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="PathFusionNet: adaptive multi-path fusion network for 15-min renewable power forecasting" width="100%">
+</p>
+
 # PathFusionNet: code and results
 
 Code for the paper *PathFusionNet: An Adaptive Multi-Path Fusion Network for Renewable Power

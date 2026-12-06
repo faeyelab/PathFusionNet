@@ -1,0 +1,22 @@
+\begin{table}[!t]
+\centering
+\caption{Random 60/20/20 split of the previous version (scalers fitted on all data; three seeds), re-expressed in \% of capacity. $\Delta$: per-site relative nRMSE reduction of the previous model (single-token core with iTransformer expert); $p$: Wilcoxon test across sites. This split places neighboring 15-min intervals in the training and test sets and is reported for comparison only.}
+\label{tab:random}
+\footnotesize
+\renewcommand{\arraystretch}{1.08}
+\resizebox{\columnwidth}{!}{\begin{tabular}{lcccc}
+\toprule
+\textbf{Model} & \textbf{nRMSE} & $\Delta$ (\%) & $p$ & \textbf{wins} \\
+\midrule
+iTransformer & 3.06 & $+1.28$ & $<$0.001 & 14/14 \\
+TimeMixer & 3.10 & $+2.56$ & $<$0.001 & 13/14 \\
+PatchTST & 3.93 & $+16.50$ & $<$0.001 & 14/14 \\
+DiffTime & 3.84 & $+20.17$ & $<$0.001 & 14/14 \\
+Two iTransformers (seed ensemble) & 3.03 & $+0.17$ & 0.03 & 11/14 \\
+Single-token core + iTransformer, plain average & 3.02 & $-0.02$ & 0.50 & 5/14 \\
+Best classical model per site (oracle) & -- & $+14.85$ & $<$0.001 & 14/14 \\
+\midrule
+\rowcolor{pfnOurs}\textbf{Model of the previous version} & 3.02 & -- & -- & -- \\
+\bottomrule
+\end{tabular}}
+\end{table}

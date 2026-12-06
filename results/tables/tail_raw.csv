@@ -1,0 +1,637 @@
+site,type,regime,model,n,frac,rmse
+1,solar,"Overcast days (bottom 10\% daily irradiance), daytime",core_seq,640,0.038025072782365874,4.947593053181966
+1,solar,"Overcast days (bottom 10\% daily irradiance), daytime",itransformer,640,0.038025072782365874,4.911314328511556
+1,solar,"Overcast days (bottom 10\% daily irradiance), daytime",it_ens2,640,0.038025072782365874,4.869594732920329
+1,solar,"Overcast days (bottom 10\% daily irradiance), daytime",lstm,640,0.038025072782365874,5.1931179364522295
+1,solar,"Overcast days (bottom 10\% daily irradiance), daytime",tcnn,640,0.038025072782365874,5.182454744974772
+1,solar,"Overcast days (bottom 10\% daily irradiance), daytime",transformer,640,0.038025072782365874,5.246908346811931
+1,solar,"Severely overcast days (bottom 5\%), daytime",core_seq,137,0.008139742142475195,4.202718257904053
+1,solar,"Severely overcast days (bottom 5\%), daytime",itransformer,137,0.008139742142475195,4.207589626312256
+1,solar,"Severely overcast days (bottom 5\%), daytime",it_ens2,137,0.008139742142475195,4.182149251302083
+1,solar,"Severely overcast days (bottom 5\%), daytime",lstm,137,0.008139742142475195,4.609506130218506
+1,solar,"Severely overcast days (bottom 5\%), daytime",tcnn,137,0.008139742142475195,4.595066547393799
+1,solar,"Severely overcast days (bottom 5\%), daytime",transformer,137,0.008139742142475195,4.858747164408366
+1,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),core_seq,898,0.053353930247757114,7.6246077219645185
+1,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),itransformer,898,0.053353930247757114,7.543290138244629
+1,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),it_ens2,898,0.053353930247757114,7.503930886586507
+1,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),lstm,898,0.053353930247757114,7.940285046895345
+1,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),tcnn,898,0.053353930247757114,7.905690828959147
+1,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),transformer,898,0.053353930247757114,8.047441641489664
+1,solar,Upper tail of generation ($\geq$ 90th pct.),core_seq,1666,0.09898401758659617,4.287246545155843
+1,solar,Upper tail of generation ($\geq$ 90th pct.),itransformer,1666,0.09898401758659617,4.290985266367595
+1,solar,Upper tail of generation ($\geq$ 90th pct.),it_ens2,1666,0.09898401758659617,4.246233304341634
+1,solar,Upper tail of generation ($\geq$ 90th pct.),lstm,1666,0.09898401758659617,4.49256165822347
+1,solar,Upper tail of generation ($\geq$ 90th pct.),tcnn,1666,0.09898401758659617,4.4439239501953125
+1,solar,Upper tail of generation ($\geq$ 90th pct.),transformer,1666,0.09898401758659617,4.741827328999837
+1,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),core_seq,902,0.0535915869526469,11.841028213500977
+1,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),itransformer,902,0.0535915869526469,11.823688189188639
+1,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),it_ens2,902,0.0535915869526469,11.787091890970865
+1,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),lstm,902,0.0535915869526469,12.668732007344564
+1,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),tcnn,902,0.0535915869526469,12.387354850769043
+1,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),transformer,902,0.0535915869526469,12.85714848836263
+1,solar,All test samples,core_seq,16831,1.0,3.4701269467671714
+1,solar,All test samples,itransformer,16831,1.0,3.4488353729248047
+1,solar,All test samples,it_ens2,16831,1.0,3.4202446142832437
+1,solar,All test samples,lstm,16831,1.0,3.5473782221476235
+1,solar,All test samples,tcnn,16831,1.0,3.555286089579264
+1,solar,All test samples,transformer,16831,1.0,3.6251262029012046
+2,solar,"Overcast days (bottom 10\% daily irradiance), daytime",core_seq,713,0.04236230764660448,5.1770830154418945
+2,solar,"Overcast days (bottom 10\% daily irradiance), daytime",itransformer,713,0.04236230764660448,5.219269776955628
+2,solar,"Overcast days (bottom 10\% daily irradiance), daytime",it_ens2,713,0.04236230764660448,5.193742238558255
+2,solar,"Overcast days (bottom 10\% daily irradiance), daytime",lstm,713,0.04236230764660448,5.101300386282115
+2,solar,"Overcast days (bottom 10\% daily irradiance), daytime",tcnn,713,0.04236230764660448,5.030094171181703
+2,solar,"Overcast days (bottom 10\% daily irradiance), daytime",transformer,713,0.04236230764660448,5.078692925282014
+2,solar,"Severely overcast days (bottom 5\%), daytime",core_seq,314,0.018656051333848254,3.9984957377115884
+2,solar,"Severely overcast days (bottom 5\%), daytime",itransformer,314,0.018656051333848254,4.106556819035457
+2,solar,"Severely overcast days (bottom 5\%), daytime",it_ens2,314,0.018656051333848254,4.08106803894043
+2,solar,"Severely overcast days (bottom 5\%), daytime",lstm,314,0.018656051333848254,3.74112116984832
+2,solar,"Severely overcast days (bottom 5\%), daytime",tcnn,314,0.018656051333848254,3.7078510186611076
+2,solar,"Severely overcast days (bottom 5\%), daytime",transformer,314,0.018656051333848254,3.738518861623911
+2,solar,"$\geq 2$ consecutive overcast days, daytime",core_seq,521,0.030954785811894717,5.115666633997208
+2,solar,"$\geq 2$ consecutive overcast days, daytime",itransformer,521,0.030954785811894717,5.148942042619754
+2,solar,"$\geq 2$ consecutive overcast days, daytime",it_ens2,521,0.030954785811894717,5.124458410801032
+2,solar,"$\geq 2$ consecutive overcast days, daytime",lstm,521,0.030954785811894717,5.017171272864708
+2,solar,"$\geq 2$ consecutive overcast days, daytime",tcnn,521,0.030954785811894717,5.004177093505859
+2,solar,"$\geq 2$ consecutive overcast days, daytime",transformer,521,0.030954785811894717,5.058047465789013
+2,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),core_seq,453,0.026914621828768345,6.80143429682805
+2,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),itransformer,453,0.026914621828768345,6.744400415665065
+2,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),it_ens2,453,0.026914621828768345,6.70657231257512
+2,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),lstm,453,0.026914621828768345,6.514862989768004
+2,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),tcnn,453,0.026914621828768345,6.704932481814654
+2,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),transformer,453,0.026914621828768345,6.669405912741635
+2,solar,Upper tail of generation ($\geq$ 90th pct.),core_seq,1438,0.08543758540787832,5.308729807535807
+2,solar,Upper tail of generation ($\geq$ 90th pct.),itransformer,1438,0.08543758540787832,5.251685778299968
+2,solar,Upper tail of generation ($\geq$ 90th pct.),it_ens2,1438,0.08543758540787832,5.221536709712102
+2,solar,Upper tail of generation ($\geq$ 90th pct.),lstm,1438,0.08543758540787832,5.487233308645394
+2,solar,Upper tail of generation ($\geq$ 90th pct.),tcnn,1438,0.08543758540787832,5.5117100935715895
+2,solar,Upper tail of generation ($\geq$ 90th pct.),transformer,1438,0.08543758540787832,5.500204624273838
+2,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),core_seq,767,0.0455706731626166,11.16059987972944
+2,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),itransformer,767,0.0455706731626166,11.19233278127817
+2,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),it_ens2,767,0.0455706731626166,11.17307002727802
+2,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),lstm,767,0.0455706731626166,11.52791414505396
+2,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),tcnn,767,0.0455706731626166,11.222575505574545
+2,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),transformer,767,0.0455706731626166,11.146132151285807
+2,solar,All test samples,core_seq,16831,1.0,3.0398278358655095
+2,solar,All test samples,itransformer,16831,1.0,3.0560302734375
+2,solar,All test samples,it_ens2,16831,1.0,3.0350411855257473
+2,solar,All test samples,lstm,16831,1.0,3.017757427998078
+2,solar,All test samples,tcnn,16831,1.0,3.074013269864596
+2,solar,All test samples,transformer,16831,1.0,3.015135740622496
+3,solar,"Overcast days (bottom 10\% daily irradiance), daytime",core_seq,40,0.008208495793145906,11.211724546220568
+3,solar,"Overcast days (bottom 10\% daily irradiance), daytime",itransformer,40,0.008208495793145906,11.523365179697672
+3,solar,"Overcast days (bottom 10\% daily irradiance), daytime",it_ens2,40,0.008208495793145906,11.474287774827745
+3,solar,"Overcast days (bottom 10\% daily irradiance), daytime",lstm,40,0.008208495793145906,11.2404465675354
+3,solar,"Overcast days (bottom 10\% daily irradiance), daytime",tcnn,40,0.008208495793145906,11.462614006466334
+3,solar,"Overcast days (bottom 10\% daily irradiance), daytime",transformer,40,0.008208495793145906,11.904715432061089
+3,solar,"Severely overcast days (bottom 5\%), daytime",core_seq,40,0.008208495793145906,11.211724546220568
+3,solar,"Severely overcast days (bottom 5\%), daytime",itransformer,40,0.008208495793145906,11.523365179697672
+3,solar,"Severely overcast days (bottom 5\%), daytime",it_ens2,40,0.008208495793145906,11.474287774827745
+3,solar,"Severely overcast days (bottom 5\%), daytime",lstm,40,0.008208495793145906,11.2404465675354
+3,solar,"Severely overcast days (bottom 5\%), daytime",tcnn,40,0.008208495793145906,11.462614006466334
+3,solar,"Severely overcast days (bottom 5\%), daytime",transformer,40,0.008208495793145906,11.904715432061089
+3,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),core_seq,145,0.02975579725015391,8.690987957848444
+3,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),itransformer,145,0.02975579725015391,8.707296053568522
+3,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),it_ens2,145,0.02975579725015391,8.670108053419325
+3,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),lstm,145,0.02975579725015391,8.477678563859728
+3,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),tcnn,145,0.02975579725015391,8.552113109164766
+3,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),transformer,145,0.02975579725015391,8.650710582733154
+3,solar,Upper tail of generation ($\geq$ 90th pct.),core_seq,452,0.09275600246254874,9.706958134969076
+3,solar,Upper tail of generation ($\geq$ 90th pct.),itransformer,452,0.09275600246254874,9.67846817440457
+3,solar,Upper tail of generation ($\geq$ 90th pct.),it_ens2,452,0.09275600246254874,9.643553892771402
+3,solar,Upper tail of generation ($\geq$ 90th pct.),lstm,452,0.09275600246254874,9.55625189675225
+3,solar,Upper tail of generation ($\geq$ 90th pct.),tcnn,452,0.09275600246254874,9.929279221428764
+3,solar,Upper tail of generation ($\geq$ 90th pct.),transformer,452,0.09275600246254874,9.628984663221571
+3,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),core_seq,421,0.08639441822286066,18.623804516262478
+3,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),itransformer,421,0.08639441822286066,18.80456182691786
+3,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),it_ens2,421,0.08639441822286066,18.779648145039875
+3,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),lstm,421,0.08639441822286066,19.13042386372884
+3,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),tcnn,421,0.08639441822286066,18.834059503343372
+3,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),transformer,421,0.08639441822286066,18.888791932000057
+3,solar,All test samples,core_seq,4873,1.0,6.239556603961521
+3,solar,All test samples,itransformer,4873,1.0,6.280549234814114
+3,solar,All test samples,it_ens2,4873,1.0,6.249843041102092
+3,solar,All test samples,lstm,4873,1.0,6.198998159832424
+3,solar,All test samples,tcnn,4873,1.0,6.353703472349378
+3,solar,All test samples,transformer,4873,1.0,6.308892435497707
+4,solar,"Overcast days (bottom 10\% daily irradiance), daytime",core_seq,638,0.03790624442992098,1.2975690915034368
+4,solar,"Overcast days (bottom 10\% daily irradiance), daytime",itransformer,638,0.03790624442992098,1.5287330517402065
+4,solar,"Overcast days (bottom 10\% daily irradiance), daytime",it_ens2,638,0.03790624442992098,1.5049192232963364
+4,solar,"Overcast days (bottom 10\% daily irradiance), daytime",lstm,638,0.03790624442992098,1.6556396239843123
+4,solar,"Overcast days (bottom 10\% daily irradiance), daytime",tcnn,638,0.03790624442992098,1.4119645265432503
+4,solar,"Overcast days (bottom 10\% daily irradiance), daytime",transformer,638,0.03790624442992098,1.5192975447728083
+4,solar,"Severely overcast days (bottom 5\%), daytime",core_seq,133,0.007902085437585409,0.9276274228707339
+4,solar,"Severely overcast days (bottom 5\%), daytime",itransformer,133,0.007902085437585409,1.2017854666098569
+4,solar,"Severely overcast days (bottom 5\%), daytime",it_ens2,133,0.007902085437585409,1.1832167857732527
+4,solar,"Severely overcast days (bottom 5\%), daytime",lstm,133,0.007902085437585409,1.118582823337653
+4,solar,"Severely overcast days (bottom 5\%), daytime",tcnn,133,0.007902085437585409,1.0475637056888678
+4,solar,"Severely overcast days (bottom 5\%), daytime",transformer,133,0.007902085437585409,1.3077000165596988
+4,solar,"$\geq 2$ consecutive overcast days, daytime",core_seq,203,0.012061077773156676,1.3846902663891132
+4,solar,"$\geq 2$ consecutive overcast days, daytime",itransformer,203,0.012061077773156676,1.5600383893037453
+4,solar,"$\geq 2$ consecutive overcast days, daytime",it_ens2,203,0.012061077773156676,1.5435437055734489
+4,solar,"$\geq 2$ consecutive overcast days, daytime",lstm,203,0.012061077773156676,1.6784373919169109
+4,solar,"$\geq 2$ consecutive overcast days, daytime",tcnn,203,0.012061077773156676,1.4579018262716439
+4,solar,"$\geq 2$ consecutive overcast days, daytime",transformer,203,0.012061077773156676,1.5532585596426938
+4,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),core_seq,435,0.025845166656764305,8.670030740591196
+4,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),itransformer,435,0.025845166656764305,8.963976395435823
+4,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),it_ens2,435,0.025845166656764305,8.925702266204052
+4,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),lstm,435,0.025845166656764305,9.165597084241035
+4,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),tcnn,435,0.025845166656764305,9.08634356963329
+4,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),transformer,435,0.025845166656764305,9.152016028379784
+4,solar,Upper tail of generation ($\geq$ 90th pct.),core_seq,1625,0.09654803636147585,5.548878938723834
+4,solar,Upper tail of generation ($\geq$ 90th pct.),itransformer,1625,0.09654803636147585,5.837159768129006
+4,solar,Upper tail of generation ($\geq$ 90th pct.),it_ens2,1625,0.09654803636147585,5.792525120270558
+4,solar,Upper tail of generation ($\geq$ 90th pct.),lstm,1625,0.09654803636147585,6.146878462571365
+4,solar,Upper tail of generation ($\geq$ 90th pct.),tcnn,1625,0.09654803636147585,5.777999070974496
+4,solar,Upper tail of generation ($\geq$ 90th pct.),transformer,1625,0.09654803636147585,5.839362511268028
+4,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),core_seq,832,0.04943259461707564,11.087811298859426
+4,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),itransformer,832,0.04943259461707564,11.355802829448992
+4,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),it_ens2,832,0.04943259461707564,11.325862591083235
+4,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),lstm,832,0.04943259461707564,12.645091032370543
+4,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),tcnn,832,0.04943259461707564,11.542689005533854
+4,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),transformer,832,0.04943259461707564,11.52545880048703
+4,solar,All test samples,core_seq,16831,1.0,3.1268015885964417
+4,solar,All test samples,itransformer,16831,1.0,3.217472296494704
+4,solar,All test samples,it_ens2,16831,1.0,3.1921022366254754
+4,solar,All test samples,lstm,16831,1.0,3.4629620038546047
+4,solar,All test samples,tcnn,16831,1.0,3.257623207874787
+4,solar,All test samples,transformer,16831,1.0,3.2773492275140224
+5,solar,"Overcast days (bottom 10\% daily irradiance), daytime",core_seq,547,0.03249955439367833,0.809501481778694
+5,solar,"Overcast days (bottom 10\% daily irradiance), daytime",itransformer,547,0.03249955439367833,0.7841426314729634
+5,solar,"Overcast days (bottom 10\% daily irradiance), daytime",it_ens2,547,0.03249955439367833,0.7139240792303374
+5,solar,"Overcast days (bottom 10\% daily irradiance), daytime",lstm,547,0.03249955439367833,1.0547672257278904
+5,solar,"Overcast days (bottom 10\% daily irradiance), daytime",tcnn,547,0.03249955439367833,0.8102806228579897
+5,solar,"Overcast days (bottom 10\% daily irradiance), daytime",transformer,547,0.03249955439367833,0.7578674771568993
+5,solar,"Severely overcast days (bottom 5\%), daytime",core_seq,248,0.014734715703166775,0.6469704707463583
+5,solar,"Severely overcast days (bottom 5\%), daytime",itransformer,248,0.014734715703166775,0.6398352890303641
+5,solar,"Severely overcast days (bottom 5\%), daytime",it_ens2,248,0.014734715703166775,0.5638181440757983
+5,solar,"Severely overcast days (bottom 5\%), daytime",lstm,248,0.014734715703166775,0.8590969714251431
+5,solar,"Severely overcast days (bottom 5\%), daytime",tcnn,248,0.014734715703166775,0.6373117548046691
+5,solar,"Severely overcast days (bottom 5\%), daytime",transformer,248,0.014734715703166775,0.6233069390961617
+5,solar,"$\geq 2$ consecutive overcast days, daytime",core_seq,120,0.007129701146693601,0.8494694485808864
+5,solar,"$\geq 2$ consecutive overcast days, daytime",itransformer,120,0.007129701146693601,0.8696859894376813
+5,solar,"$\geq 2$ consecutive overcast days, daytime",it_ens2,120,0.007129701146693601,0.779278368660898
+5,solar,"$\geq 2$ consecutive overcast days, daytime",lstm,120,0.007129701146693601,1.2434983975959548
+5,solar,"$\geq 2$ consecutive overcast days, daytime",tcnn,120,0.007129701146693601,0.8151670116366763
+5,solar,"$\geq 2$ consecutive overcast days, daytime",transformer,120,0.007129701146693601,0.83350450703592
+5,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),core_seq,731,0.04343176281860852,6.682136998032078
+5,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),itransformer,731,0.04343176281860852,6.713657523646499
+5,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),it_ens2,731,0.04343176281860852,6.67318633108428
+5,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),lstm,731,0.04343176281860852,7.244971448724921
+5,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),tcnn,731,0.04343176281860852,6.822110956365411
+5,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),transformer,731,0.04343176281860852,6.686377669825699
+5,solar,Upper tail of generation ($\geq$ 90th pct.),core_seq,1588,0.09434971184124533,5.521277514371005
+5,solar,Upper tail of generation ($\geq$ 90th pct.),itransformer,1588,0.09434971184124533,6.0638784639763115
+5,solar,Upper tail of generation ($\geq$ 90th pct.),it_ens2,1588,0.09434971184124533,6.045173298228871
+5,solar,Upper tail of generation ($\geq$ 90th pct.),lstm,1588,0.09434971184124533,5.882495388840184
+5,solar,Upper tail of generation ($\geq$ 90th pct.),tcnn,1588,0.09434971184124533,5.852917902397387
+5,solar,Upper tail of generation ($\geq$ 90th pct.),transformer,1588,0.09434971184124533,5.892672683253433
+5,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),core_seq,793,0.047115441744400216,7.25111079938484
+5,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),itransformer,793,0.047115441744400216,7.317788673169685
+5,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),it_ens2,793,0.047115441744400216,7.280712416677765
+5,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),lstm,793,0.047115441744400216,7.780117266105883
+5,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),tcnn,793,0.047115441744400216,7.4625864895907315
+5,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),transformer,793,0.047115441744400216,7.127057566787258
+5,solar,All test samples,core_seq,16831,1.0,2.7170099634112734
+5,solar,All test samples,itransformer,16831,1.0,2.8564873608675874
+5,solar,All test samples,it_ens2,16831,1.0,2.83792698022091
+5,solar,All test samples,lstm,16831,1.0,2.9289673313950044
+5,solar,All test samples,tcnn,16831,1.0,2.83825802080559
+5,solar,All test samples,transformer,16831,1.0,2.811531009096088
+6,solar,"Overcast days (bottom 10\% daily irradiance), daytime",core_seq,1745,0.10367773750816944,1.952084416434878
+6,solar,"Overcast days (bottom 10\% daily irradiance), daytime",itransformer,1745,0.10367773750816944,2.022874355316162
+6,solar,"Overcast days (bottom 10\% daily irradiance), daytime",it_ens2,1745,0.10367773750816944,1.996236244837443
+6,solar,"Overcast days (bottom 10\% daily irradiance), daytime",lstm,1745,0.10367773750816944,2.199484053112212
+6,solar,"Overcast days (bottom 10\% daily irradiance), daytime",tcnn,1745,0.10367773750816944,2.3238245078495567
+6,solar,"Overcast days (bottom 10\% daily irradiance), daytime",transformer,1745,0.10367773750816944,2.1636471861884705
+6,solar,"Severely overcast days (bottom 5\%), daytime",core_seq,1116,0.06630622066425049,1.9251611686888195
+6,solar,"Severely overcast days (bottom 5\%), daytime",itransformer,1116,0.06630622066425049,2.0085603850228444
+6,solar,"Severely overcast days (bottom 5\%), daytime",it_ens2,1116,0.06630622066425049,1.991673197065081
+6,solar,"Severely overcast days (bottom 5\%), daytime",lstm,1116,0.06630622066425049,2.110547451745896
+6,solar,"Severely overcast days (bottom 5\%), daytime",tcnn,1116,0.06630622066425049,2.326833861214774
+6,solar,"Severely overcast days (bottom 5\%), daytime",transformer,1116,0.06630622066425049,2.2061716942560103
+6,solar,"$\geq 2$ consecutive overcast days, daytime",core_seq,1274,0.07569366050739706,2.054001603807722
+6,solar,"$\geq 2$ consecutive overcast days, daytime",itransformer,1274,0.07569366050739706,2.1517297767457504
+6,solar,"$\geq 2$ consecutive overcast days, daytime",it_ens2,1274,0.07569366050739706,2.1258793558393205
+6,solar,"$\geq 2$ consecutive overcast days, daytime",lstm,1274,0.07569366050739706,2.278146743774414
+6,solar,"$\geq 2$ consecutive overcast days, daytime",tcnn,1274,0.07569366050739706,2.4582793031420027
+6,solar,"$\geq 2$ consecutive overcast days, daytime",transformer,1274,0.07569366050739706,2.308906146458217
+6,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),core_seq,980,0.058225892697997744,4.078448159354074
+6,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),itransformer,980,0.058225892697997744,4.1886115074157715
+6,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),it_ens2,980,0.058225892697997744,4.124669915153866
+6,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),lstm,980,0.058225892697997744,5.046903178805397
+6,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),tcnn,980,0.058225892697997744,4.636171318235852
+6,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),transformer,980,0.058225892697997744,4.495530128479003
+6,solar,Upper tail of generation ($\geq$ 90th pct.),core_seq,1022,0.0607212880993405,2.7428453309195384
+6,solar,Upper tail of generation ($\geq$ 90th pct.),itransformer,1022,0.0607212880993405,2.9776649248032343
+6,solar,Upper tail of generation ($\geq$ 90th pct.),it_ens2,1022,0.0607212880993405,2.9057669639587402
+6,solar,Upper tail of generation ($\geq$ 90th pct.),lstm,1022,0.0607212880993405,3.582133225032262
+6,solar,Upper tail of generation ($\geq$ 90th pct.),tcnn,1022,0.0607212880993405,3.1319789659409296
+6,solar,Upper tail of generation ($\geq$ 90th pct.),transformer,1022,0.0607212880993405,2.857650745482672
+6,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),core_seq,918,0.05454221377220605,5.477826141175769
+6,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),itransformer,918,0.05454221377220605,5.738263811383928
+6,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),it_ens2,918,0.05454221377220605,5.660895847138904
+6,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),lstm,918,0.05454221377220605,6.70633111681257
+6,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),tcnn,918,0.05454221377220605,5.925444421314057
+6,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),transformer,918,0.05454221377220605,5.691056592123849
+6,solar,All test samples,core_seq,16831,1.0,1.972328708285377
+6,solar,All test samples,itransformer,16831,1.0,2.0532916273389543
+6,solar,All test samples,it_ens2,16831,1.0,2.0116175356365384
+6,solar,All test samples,lstm,16831,1.0,2.6503915446145196
+6,solar,All test samples,tcnn,16831,1.0,2.401515075138637
+6,solar,All test samples,transformer,16831,1.0,2.371218090965634
+7,solar,"Overcast days (bottom 10\% daily irradiance), daytime",core_seq,1435,0.08525934287921098,1.7119792434904308
+7,solar,"Overcast days (bottom 10\% daily irradiance), daytime",itransformer,1435,0.08525934287921098,2.039814127816094
+7,solar,"Overcast days (bottom 10\% daily irradiance), daytime",it_ens2,1435,0.08525934287921098,1.98484202226003
+7,solar,"Overcast days (bottom 10\% daily irradiance), daytime",lstm,1435,0.08525934287921098,2.2430715958277383
+7,solar,"Overcast days (bottom 10\% daily irradiance), daytime",tcnn,1435,0.08525934287921098,2.7800889147652517
+7,solar,"Overcast days (bottom 10\% daily irradiance), daytime",transformer,1435,0.08525934287921098,2.115254137251112
+7,solar,"Severely overcast days (bottom 5\%), daytime",core_seq,849,0.05044263561285723,1.6266593668195937
+7,solar,"Severely overcast days (bottom 5\%), daytime",itransformer,849,0.05044263561285723,1.9037699699401855
+7,solar,"Severely overcast days (bottom 5\%), daytime",it_ens2,849,0.05044263561285723,1.8478063742319744
+7,solar,"Severely overcast days (bottom 5\%), daytime",lstm,849,0.05044263561285723,2.21133742067549
+7,solar,"Severely overcast days (bottom 5\%), daytime",tcnn,849,0.05044263561285723,2.70018564330207
+7,solar,"Severely overcast days (bottom 5\%), daytime",transformer,849,0.05044263561285723,2.0576206843058267
+7,solar,"$\geq 2$ consecutive overcast days, daytime",core_seq,927,0.05507694135820807,1.8100589513778687
+7,solar,"$\geq 2$ consecutive overcast days, daytime",itransformer,927,0.05507694135820807,2.0703596538967557
+7,solar,"$\geq 2$ consecutive overcast days, daytime",it_ens2,927,0.05507694135820807,2.0163979132970176
+7,solar,"$\geq 2$ consecutive overcast days, daytime",lstm,927,0.05507694135820807,2.294132179684109
+7,solar,"$\geq 2$ consecutive overcast days, daytime",tcnn,927,0.05507694135820807,2.748011615541246
+7,solar,"$\geq 2$ consecutive overcast days, daytime",transformer,927,0.05507694135820807,2.1709461344612966
+7,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),core_seq,899,0.05341334442397956,4.788107872009277
+7,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),itransformer,899,0.05341334442397956,5.068668391969468
+7,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),it_ens2,899,0.05341334442397956,4.996127817365859
+7,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),lstm,899,0.05341334442397956,6.148063606686062
+7,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),tcnn,899,0.05341334442397956,6.596144570244683
+7,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),transformer,899,0.05341334442397956,6.024750471115112
+7,solar,Upper tail of generation ($\geq$ 90th pct.),core_seq,932,0.0553740122393203,3.3892328871621022
+7,solar,Upper tail of generation ($\geq$ 90th pct.),itransformer,932,0.0553740122393203,3.9286017417907715
+7,solar,Upper tail of generation ($\geq$ 90th pct.),it_ens2,932,0.0553740122393203,3.8764301935831704
+7,solar,Upper tail of generation ($\geq$ 90th pct.),lstm,932,0.0553740122393203,5.517445537779067
+7,solar,Upper tail of generation ($\geq$ 90th pct.),tcnn,932,0.0553740122393203,5.789603524737888
+7,solar,Upper tail of generation ($\geq$ 90th pct.),transformer,932,0.0553740122393203,4.7568840450710725
+7,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),core_seq,993,0.05899827698888955,6.023471222983467
+7,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),itransformer,993,0.05899827698888955,6.284843815697564
+7,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),it_ens2,993,0.05899827698888955,6.23674816555447
+7,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),lstm,993,0.05899827698888955,7.648303773668077
+7,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),tcnn,993,0.05899827698888955,7.862130535973443
+7,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),transformer,993,0.05899827698888955,7.355871730380588
+7,solar,All test samples,core_seq,16831,1.0,2.2414158450232615
+7,solar,All test samples,itransformer,16831,1.0,2.5073934263653226
+7,solar,All test samples,it_ens2,16831,1.0,2.448652121755812
+7,solar,All test samples,lstm,16831,1.0,3.1132615937127004
+7,solar,All test samples,tcnn,16831,1.0,3.76182927025689
+7,solar,All test samples,transformer,16831,1.0,3.55266981654697
+8,solar,"Overcast days (bottom 10\% daily irradiance), daytime",core_seq,365,0.02192587252958491,2.6079136795467797
+8,solar,"Overcast days (bottom 10\% daily irradiance), daytime",itransformer,365,0.02192587252958491,2.622455490960015
+8,solar,"Overcast days (bottom 10\% daily irradiance), daytime",it_ens2,365,0.02192587252958491,2.5959227482477822
+8,solar,"Overcast days (bottom 10\% daily irradiance), daytime",lstm,365,0.02192587252958491,2.8462555673387318
+8,solar,"Overcast days (bottom 10\% daily irradiance), daytime",tcnn,365,0.02192587252958491,2.684108482466804
+8,solar,"Overcast days (bottom 10\% daily irradiance), daytime",transformer,365,0.02192587252958491,2.6406819290584984
+8,solar,"Severely overcast days (bottom 5\%), daytime",core_seq,143,0.00859013636090587,3.145273195372688
+8,solar,"Severely overcast days (bottom 5\%), daytime",itransformer,143,0.00859013636090587,3.203742570347256
+8,solar,"Severely overcast days (bottom 5\%), daytime",it_ens2,143,0.00859013636090587,3.1695303652021622
+8,solar,"Severely overcast days (bottom 5\%), daytime",lstm,143,0.00859013636090587,3.6321157879299584
+8,solar,"Severely overcast days (bottom 5\%), daytime",tcnn,143,0.00859013636090587,3.3104683293236623
+8,solar,"Severely overcast days (bottom 5\%), daytime",transformer,143,0.00859013636090587,3.193099233839247
+8,solar,"$\geq 2$ consecutive overcast days, daytime",core_seq,144,0.008650207244548567,2.530973686112298
+8,solar,"$\geq 2$ consecutive overcast days, daytime",itransformer,144,0.008650207244548567,2.592310905456543
+8,solar,"$\geq 2$ consecutive overcast days, daytime",it_ens2,144,0.008650207244548567,2.5630668799082437
+8,solar,"$\geq 2$ consecutive overcast days, daytime",lstm,144,0.008650207244548567,2.867618534300062
+8,solar,"$\geq 2$ consecutive overcast days, daytime",tcnn,144,0.008650207244548567,2.7045779758029513
+8,solar,"$\geq 2$ consecutive overcast days, daytime",transformer,144,0.008650207244548567,2.6377445459365845
+8,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),core_seq,293,0.017600768907310625,3.7754982047610817
+8,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),itransformer,293,0.017600768907310625,3.7416285938686795
+8,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),it_ens2,293,0.017600768907310625,3.712515168719822
+8,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),lstm,293,0.017600768907310625,3.6549395985073514
+8,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),tcnn,293,0.017600768907310625,3.7713514433966737
+8,solar,Irradiance transition ($|\Delta I|>30\%$ of range in 1 h),transformer,293,0.017600768907310625,3.7349671787685814
+8,solar,Upper tail of generation ($\geq$ 90th pct.),core_seq,1643,0.09869646182495345,5.207894775602553
+8,solar,Upper tail of generation ($\geq$ 90th pct.),itransformer,1643,0.09869646182495345,5.263384448157416
+8,solar,Upper tail of generation ($\geq$ 90th pct.),it_ens2,1643,0.09869646182495345,5.241734584172566
+8,solar,Upper tail of generation ($\geq$ 90th pct.),lstm,1643,0.09869646182495345,5.451217227511935
+8,solar,Upper tail of generation ($\geq$ 90th pct.),tcnn,1643,0.09869646182495345,5.241959227455987
+8,solar,Upper tail of generation ($\geq$ 90th pct.),transformer,1643,0.09869646182495345,5.329130093256633
+8,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),core_seq,783,0.04703550189223284,6.323396894666883
+8,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),itransformer,783,0.04703550189223284,6.4092206954956055
+8,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),it_ens2,783,0.04703550189223284,6.393277512656319
+8,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),lstm,783,0.04703550189223284,7.011860741509332
+8,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),tcnn,783,0.04703550189223284,6.768219470977783
+8,solar,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),transformer,783,0.04703550189223284,6.73977189593845
+8,solar,All test samples,core_seq,16647,1.0,2.4589892890718246
+8,solar,All test samples,itransformer,16647,1.0,2.4894090493520102
+8,solar,All test samples,it_ens2,16647,1.0,2.472027540206909
+8,solar,All test samples,lstm,16647,1.0,2.5403167141808405
+8,solar,All test samples,tcnn,16647,1.0,2.4900323152542114
+8,solar,All test samples,transformer,16647,1.0,2.4893410338295836
+9,wind,Calm wind ($<3$ m/s),core_seq,3381,0.2008793298080922,0.8543362320472898
+9,wind,Calm wind ($<3$ m/s),itransformer,3381,0.2008793298080922,0.8196876305923718
+9,wind,Calm wind ($<3$ m/s),it_ens2,3381,0.2008793298080922,0.7685107414168542
+9,wind,Calm wind ($<3$ m/s),lstm,3381,0.2008793298080922,0.7995700595354793
+9,wind,Calm wind ($<3$ m/s),tcnn,3381,0.2008793298080922,0.8962358288492016
+9,wind,Calm wind ($<3$ m/s),transformer,3381,0.2008793298080922,0.9209760311075333
+9,wind,Extended calm ($\geq 6$ h),core_seq,1211,0.07195056740538293,0.4640852863138372
+9,wind,Extended calm ($\geq 6$ h),itransformer,1211,0.07195056740538293,0.3866317697647043
+9,wind,Extended calm ($\geq 6$ h),it_ens2,1211,0.07195056740538293,0.3177588134502321
+9,wind,Extended calm ($\geq 6$ h),lstm,1211,0.07195056740538293,0.43710139062669545
+9,wind,Extended calm ($\geq 6$ h),tcnn,1211,0.07195056740538293,0.4469012070183802
+9,wind,Extended calm ($\geq 6$ h),transformer,1211,0.07195056740538293,0.618779754598534
+9,wind,Extended calm ($\geq 12$ h),core_seq,270,0.016041827580060602,0.37688519115801217
+9,wind,Extended calm ($\geq 12$ h),itransformer,270,0.016041827580060602,0.324949556930298
+9,wind,Extended calm ($\geq 12$ h),it_ens2,270,0.016041827580060602,0.2532668988712709
+9,wind,Extended calm ($\geq 12$ h),lstm,270,0.016041827580060602,0.4250334569500753
+9,wind,Extended calm ($\geq 12$ h),tcnn,270,0.016041827580060602,0.36877929562270034
+9,wind,Extended calm ($\geq 12$ h),transformer,270,0.016041827580060602,0.6141606354552889
+9,wind,High wind ($>$95th percentile),core_seq,997,0.05923593369377934,6.543951002435652
+9,wind,High wind ($>$95th percentile),itransformer,997,0.05923593369377934,5.817668606536557
+9,wind,High wind ($>$95th percentile),it_ens2,997,0.05923593369377934,5.717608262392808
+9,wind,High wind ($>$95th percentile),lstm,997,0.05923593369377934,5.921023622506394
+9,wind,High wind ($>$95th percentile),tcnn,997,0.05923593369377934,5.664064747717244
+9,wind,High wind ($>$95th percentile),transformer,997,0.05923593369377934,7.235352198282878
+9,wind,Wind ramp ($>5$ m/s in 2 h),core_seq,563,0.03345018121323748,9.022794588647708
+9,wind,Wind ramp ($>5$ m/s in 2 h),itransformer,563,0.03345018121323748,8.771681544756648
+9,wind,Wind ramp ($>5$ m/s in 2 h),it_ens2,563,0.03345018121323748,8.705662236069188
+9,wind,Wind ramp ($>5$ m/s in 2 h),lstm,563,0.03345018121323748,9.538316245030876
+9,wind,Wind ramp ($>5$ m/s in 2 h),tcnn,563,0.03345018121323748,9.160586077757557
+9,wind,Wind ramp ($>5$ m/s in 2 h),transformer,563,0.03345018121323748,9.803611421424533
+9,wind,Upper tail of generation ($\geq$ 90th pct.),core_seq,2293,0.13623670607807023,7.155210803253483
+9,wind,Upper tail of generation ($\geq$ 90th pct.),itransformer,2293,0.13623670607807023,6.651467024677932
+9,wind,Upper tail of generation ($\geq$ 90th pct.),it_ens2,2293,0.13623670607807023,6.597506397902364
+9,wind,Upper tail of generation ($\geq$ 90th pct.),lstm,2293,0.13623670607807023,6.712212064852217
+9,wind,Upper tail of generation ($\geq$ 90th pct.),tcnn,2293,0.13623670607807023,6.6913906572643755
+9,wind,Upper tail of generation ($\geq$ 90th pct.),transformer,2293,0.13623670607807023,7.658389602044617
+9,wind,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),core_seq,1037,0.061612500742677205,11.562424155598137
+9,wind,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),itransformer,1037,0.061612500742677205,11.858209616407402
+9,wind,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),it_ens2,1037,0.061612500742677205,11.820820124462395
+9,wind,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),lstm,1037,0.061612500742677205,13.03893805352927
+9,wind,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),tcnn,1037,0.061612500742677205,12.377617575905541
+9,wind,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),transformer,1037,0.061612500742677205,12.283136387064
+9,wind,All test samples,core_seq,16831,1.0,4.2161140377674045
+9,wind,All test samples,itransformer,16831,1.0,4.20398230504508
+9,wind,All test samples,it_ens2,16831,1.0,4.162641647287491
+9,wind,All test samples,lstm,16831,1.0,4.36780364425094
+9,wind,All test samples,tcnn,16831,1.0,4.3214616550740965
+9,wind,All test samples,transformer,16831,1.0,4.473105665007825
+10,wind,Calm wind ($<3$ m/s),core_seq,4255,0.2528073198265106,1.564631978670756
+10,wind,Calm wind ($<3$ m/s),itransformer,4255,0.2528073198265106,1.7225931485493977
+10,wind,Calm wind ($<3$ m/s),it_ens2,4255,0.2528073198265106,1.664277195930481
+10,wind,Calm wind ($<3$ m/s),lstm,4255,0.2528073198265106,1.6407110691070557
+10,wind,Calm wind ($<3$ m/s),tcnn,4255,0.2528073198265106,1.7091120878855388
+10,wind,Calm wind ($<3$ m/s),transformer,4255,0.2528073198265106,1.6565642754236858
+10,wind,Extended calm ($\geq 6$ h),core_seq,2970,0.17646010338066662,1.0969653526941936
+10,wind,Extended calm ($\geq 6$ h),itransformer,2970,0.17646010338066662,1.1950603723526
+10,wind,Extended calm ($\geq 6$ h),it_ens2,2970,0.17646010338066662,1.127486785252889
+10,wind,Extended calm ($\geq 6$ h),lstm,2970,0.17646010338066662,1.122965693473816
+10,wind,Extended calm ($\geq 6$ h),tcnn,2970,0.17646010338066662,1.2176719903945923
+10,wind,Extended calm ($\geq 6$ h),transformer,2970,0.17646010338066662,1.1492302417755127
+10,wind,Extended calm ($\geq 12$ h),core_seq,1759,0.1045095359752837,1.029187798500061
+10,wind,Extended calm ($\geq 12$ h),itransformer,1759,0.1045095359752837,1.1619776884714763
+10,wind,Extended calm ($\geq 12$ h),it_ens2,1759,0.1045095359752837,1.0962976217269897
+10,wind,Extended calm ($\geq 12$ h),lstm,1759,0.1045095359752837,1.0700462659200032
+10,wind,Extended calm ($\geq 12$ h),tcnn,1759,0.1045095359752837,1.1556622982025146
+10,wind,Extended calm ($\geq 12$ h),transformer,1759,0.1045095359752837,1.125620166460673
+10,wind,Extended calm ($\geq 24$ h),core_seq,638,0.03790624442992098,0.6647639075915018
+10,wind,Extended calm ($\geq 24$ h),itransformer,638,0.03790624442992098,0.6860225598017374
+10,wind,Extended calm ($\geq 24$ h),it_ens2,638,0.03790624442992098,0.6307681004206339
+10,wind,Extended calm ($\geq 24$ h),lstm,638,0.03790624442992098,0.6626557111740112
+10,wind,Extended calm ($\geq 24$ h),tcnn,638,0.03790624442992098,0.7460541725158691
+10,wind,Extended calm ($\geq 24$ h),transformer,638,0.03790624442992098,0.629875640074412
+10,wind,High wind ($>$95th percentile),core_seq,632,0.0375497593725863,4.024032910664876
+10,wind,High wind ($>$95th percentile),itransformer,632,0.0375497593725863,4.127259095509847
+10,wind,High wind ($>$95th percentile),it_ens2,632,0.0375497593725863,4.084749221801758
+10,wind,High wind ($>$95th percentile),lstm,632,0.0375497593725863,4.02720308303833
+10,wind,High wind ($>$95th percentile),tcnn,632,0.0375497593725863,4.0390448570251465
+10,wind,High wind ($>$95th percentile),transformer,632,0.0375497593725863,4.1746195157368975
+10,wind,Wind ramp ($>5$ m/s in 2 h),core_seq,677,0.0402233973025964,5.730852921803792
+10,wind,Wind ramp ($>5$ m/s in 2 h),itransformer,677,0.0402233973025964,5.708087921142578
+10,wind,Wind ramp ($>5$ m/s in 2 h),it_ens2,677,0.0402233973025964,5.643837928771973
+10,wind,Wind ramp ($>5$ m/s in 2 h),lstm,677,0.0402233973025964,6.092406431833903
+10,wind,Wind ramp ($>5$ m/s in 2 h),tcnn,677,0.0402233973025964,6.064160029093425
+10,wind,Wind ramp ($>5$ m/s in 2 h),transformer,677,0.0402233973025964,5.7782338460286455
+10,wind,Upper tail of generation ($\geq$ 90th pct.),core_seq,680,0.04040163983126374,4.600319703420003
+10,wind,Upper tail of generation ($\geq$ 90th pct.),itransformer,680,0.04040163983126374,4.858851591746013
+10,wind,Upper tail of generation ($\geq$ 90th pct.),it_ens2,680,0.04040163983126374,4.815761725107829
+10,wind,Upper tail of generation ($\geq$ 90th pct.),lstm,680,0.04040163983126374,4.641082604726155
+10,wind,Upper tail of generation ($\geq$ 90th pct.),tcnn,680,0.04040163983126374,4.765098412831624
+10,wind,Upper tail of generation ($\geq$ 90th pct.),transformer,680,0.04040163983126374,4.974829991658528
+10,wind,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),core_seq,755,0.04485770304794724,11.36778450012207
+10,wind,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),itransformer,755,0.04485770304794724,11.596162478129068
+10,wind,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),it_ens2,755,0.04485770304794724,11.565385500590006
+10,wind,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),lstm,755,0.04485770304794724,12.303141276041666
+10,wind,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),tcnn,755,0.04485770304794724,12.173236846923828
+10,wind,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),transformer,755,0.04485770304794724,11.883620580037435
+10,wind,All test samples,core_seq,16831,1.0,3.473599354426066
+10,wind,All test samples,itransformer,16831,1.0,3.5416977405548096
+10,wind,All test samples,it_ens2,16831,1.0,3.5041282971700034
+10,wind,All test samples,lstm,16831,1.0,3.5961167017618814
+10,wind,All test samples,tcnn,16831,1.0,3.637141307195028
+10,wind,All test samples,transformer,16831,1.0,3.5738605658213296
+11,wind,Calm wind ($<3$ m/s),core_seq,4119,0.24472699186025787,0.7677559900765467
+11,wind,Calm wind ($<3$ m/s),itransformer,4119,0.24472699186025787,0.8178065521548493
+11,wind,Calm wind ($<3$ m/s),it_ens2,4119,0.24472699186025787,0.7770542544547957
+11,wind,Calm wind ($<3$ m/s),lstm,4119,0.24472699186025787,0.7557485641453804
+11,wind,Calm wind ($<3$ m/s),tcnn,4119,0.24472699186025787,0.8507717940141055
+11,wind,Calm wind ($<3$ m/s),transformer,4119,0.24472699186025787,0.7383076430169822
+11,wind,Extended calm ($\geq 6$ h),core_seq,1547,0.09191373061612501,0.7677337737998577
+11,wind,Extended calm ($\geq 6$ h),itransformer,1547,0.09191373061612501,0.7759695502644034
+11,wind,Extended calm ($\geq 6$ h),it_ens2,1547,0.09191373061612501,0.7419347763061523
+11,wind,Extended calm ($\geq 6$ h),lstm,1547,0.09191373061612501,0.7467373653694436
+11,wind,Extended calm ($\geq 6$ h),tcnn,1547,0.09191373061612501,0.7848665770456847
+11,wind,Extended calm ($\geq 6$ h),transformer,1547,0.09191373061612501,0.6846344430839976
+11,wind,Extended calm ($\geq 12$ h),core_seq,441,0.026201651714098984,0.44117194634896734
+11,wind,Extended calm ($\geq 12$ h),itransformer,441,0.026201651714098984,0.502920662513887
+11,wind,Extended calm ($\geq 12$ h),it_ens2,441,0.026201651714098984,0.4492480144757614
+11,wind,Extended calm ($\geq 12$ h),lstm,441,0.026201651714098984,0.46005286150909835
+11,wind,Extended calm ($\geq 12$ h),tcnn,441,0.026201651714098984,0.5343798535440104
+11,wind,Extended calm ($\geq 12$ h),transformer,441,0.026201651714098984,0.3688268288217409
+11,wind,Extended calm ($\geq 24$ h),core_seq,208,0.01235814865426891,0.3510623568236226
+11,wind,Extended calm ($\geq 24$ h),itransformer,208,0.01235814865426891,0.4583361975673072
+11,wind,Extended calm ($\geq 24$ h),it_ens2,208,0.01235814865426891,0.4037917162031437
+11,wind,Extended calm ($\geq 24$ h),lstm,208,0.01235814865426891,0.4519991601757731
+11,wind,Extended calm ($\geq 24$ h),tcnn,208,0.01235814865426891,0.4895836516261502
+11,wind,Extended calm ($\geq 24$ h),transformer,208,0.01235814865426891,0.3001379143910777
+11,wind,High wind ($>$95th percentile),core_seq,911,0.05412631453864892,5.362539419822821
+11,wind,High wind ($>$95th percentile),itransformer,911,0.05412631453864892,5.4514367973764335
+11,wind,High wind ($>$95th percentile),it_ens2,911,0.05412631453864892,5.409066524569835
+11,wind,High wind ($>$95th percentile),lstm,911,0.05412631453864892,5.433726551556828
+11,wind,High wind ($>$95th percentile),tcnn,911,0.05412631453864892,5.44254466740772
+11,wind,High wind ($>$95th percentile),transformer,911,0.05412631453864892,5.559489702937579
+11,wind,Wind ramp ($>5$ m/s in 2 h),core_seq,179,0.010635137543817955,6.105742952237627
+11,wind,Wind ramp ($>5$ m/s in 2 h),itransformer,179,0.010635137543817955,6.312860142100941
+11,wind,Wind ramp ($>5$ m/s in 2 h),it_ens2,179,0.010635137543817955,6.255657664854518
+11,wind,Wind ramp ($>5$ m/s in 2 h),lstm,179,0.010635137543817955,6.4782720623594345
+11,wind,Wind ramp ($>5$ m/s in 2 h),tcnn,179,0.010635137543817955,6.325424560392746
+11,wind,Wind ramp ($>5$ m/s in 2 h),transformer,179,0.010635137543817955,6.507581653016985
+11,wind,Upper tail of generation ($\geq$ 90th pct.),core_seq,755,0.04485770304794724,5.395754098089456
+11,wind,Upper tail of generation ($\geq$ 90th pct.),itransformer,755,0.04485770304794724,5.322106839831831
+11,wind,Upper tail of generation ($\geq$ 90th pct.),it_ens2,755,0.04485770304794724,5.277035453102805
+11,wind,Upper tail of generation ($\geq$ 90th pct.),lstm,755,0.04485770304794724,5.399978200995963
+11,wind,Upper tail of generation ($\geq$ 90th pct.),tcnn,755,0.04485770304794724,5.441916590989238
+11,wind,Upper tail of generation ($\geq$ 90th pct.),transformer,755,0.04485770304794724,5.519513570098364
+11,wind,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),core_seq,668,0.03968866971659438,11.10688187056519
+11,wind,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),itransformer,668,0.03968866971659438,11.31032853816896
+11,wind,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),it_ens2,668,0.03968866971659438,11.290416011103877
+11,wind,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),lstm,668,0.03968866971659438,11.745339531689782
+11,wind,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),tcnn,668,0.03968866971659438,11.624680143414123
+11,wind,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),transformer,668,0.03968866971659438,11.5995259397359
+11,wind,All test samples,core_seq,16831,1.0,3.1019230081577494
+11,wind,All test samples,itransformer,16831,1.0,3.1752517327716454
+11,wind,All test samples,it_ens2,16831,1.0,3.150397599345506
+11,wind,All test samples,lstm,16831,1.0,3.178013133681583
+11,wind,All test samples,tcnn,16831,1.0,3.2449463802555996
+11,wind,All test samples,transformer,16831,1.0,3.2080922463927606
+12,wind,Calm wind ($<3$ m/s),core_seq,6873,0.408353633176876,1.1456464878236405
+12,wind,Calm wind ($<3$ m/s),itransformer,6873,0.408353633176876,1.171052215075252
+12,wind,Calm wind ($<3$ m/s),it_ens2,6873,0.408353633176876,1.0748438762895989
+12,wind,Calm wind ($<3$ m/s),lstm,6873,0.408353633176876,1.1430670215625955
+12,wind,Calm wind ($<3$ m/s),tcnn,6873,0.408353633176876,1.1961907449394766
+12,wind,Calm wind ($<3$ m/s),transformer,6873,0.408353633176876,1.4539892023259942
+12,wind,Extended calm ($\geq 6$ h),core_seq,5246,0.3116867684629553,0.9711247501951276
+12,wind,Extended calm ($\geq 6$ h),itransformer,5246,0.3116867684629553,1.026008917827799
+12,wind,Extended calm ($\geq 6$ h),it_ens2,5246,0.3116867684629553,0.9346638665054784
+12,wind,Extended calm ($\geq 6$ h),lstm,5246,0.3116867684629553,0.9549279104579579
+12,wind,Extended calm ($\geq 6$ h),tcnn,5246,0.3116867684629553,1.0106915777379817
+12,wind,Extended calm ($\geq 6$ h),transformer,5246,0.3116867684629553,1.3198938634660509
+12,wind,Extended calm ($\geq 12$ h),core_seq,3565,0.2118115382330224,0.8811606903268833
+12,wind,Extended calm ($\geq 12$ h),itransformer,3565,0.2118115382330224,0.9405998569546323
+12,wind,Extended calm ($\geq 12$ h),it_ens2,3565,0.2118115382330224,0.8564255755357069
+12,wind,Extended calm ($\geq 12$ h),lstm,3565,0.2118115382330224,0.8461265250889941
+12,wind,Extended calm ($\geq 12$ h),tcnn,3565,0.2118115382330224,0.9249144732350052
+12,wind,Extended calm ($\geq 12$ h),transformer,3565,0.2118115382330224,1.246378006357135
+12,wind,Extended calm ($\geq 24$ h),core_seq,1712,0.1017170696928287,0.6991964849558743
+12,wind,Extended calm ($\geq 24$ h),itransformer,1712,0.1017170696928287,0.8023131676394529
+12,wind,Extended calm ($\geq 24$ h),it_ens2,1712,0.1017170696928287,0.7065859707919033
+12,wind,Extended calm ($\geq 24$ h),lstm,1712,0.1017170696928287,0.5986343881096502
+12,wind,Extended calm ($\geq 24$ h),tcnn,1712,0.1017170696928287,0.7325524934614548
+12,wind,Extended calm ($\geq 24$ h),transformer,1712,0.1017170696928287,0.9902997450395064
+12,wind,High wind ($>$95th percentile),core_seq,44,0.0026142237537876535,4.937420228515008
+12,wind,High wind ($>$95th percentile),itransformer,44,0.0026142237537876535,4.5995873634261315
+12,wind,High wind ($>$95th percentile),it_ens2,44,0.0026142237537876535,4.548772657760466
+12,wind,High wind ($>$95th percentile),lstm,44,0.0026142237537876535,4.141789253311928
+12,wind,High wind ($>$95th percentile),tcnn,44,0.0026142237537876535,4.416584727740047
+12,wind,High wind ($>$95th percentile),transformer,44,0.0026142237537876535,4.975358404294409
+12,wind,Wind ramp ($>5$ m/s in 2 h),core_seq,87,0.005169033331352861,9.584781377002445
+12,wind,Wind ramp ($>5$ m/s in 2 h),itransformer,87,0.005169033331352861,11.533061422482886
+12,wind,Wind ramp ($>5$ m/s in 2 h),it_ens2,87,0.005169033331352861,11.493419396756876
+12,wind,Wind ramp ($>5$ m/s in 2 h),lstm,87,0.005169033331352861,9.842527996410023
+12,wind,Wind ramp ($>5$ m/s in 2 h),tcnn,87,0.005169033331352861,10.540511150552769
+12,wind,Wind ramp ($>5$ m/s in 2 h),transformer,87,0.005169033331352861,10.54985017487497
+12,wind,Upper tail of generation ($\geq$ 90th pct.),core_seq,1845,0.10961915513041412,3.7529615440753976
+12,wind,Upper tail of generation ($\geq$ 90th pct.),itransformer,1845,0.10961915513041412,3.549965343090019
+12,wind,Upper tail of generation ($\geq$ 90th pct.),it_ens2,1845,0.10961915513041412,3.5138190394700177
+12,wind,Upper tail of generation ($\geq$ 90th pct.),lstm,1845,0.10961915513041412,2.5677405222497804
+12,wind,Upper tail of generation ($\geq$ 90th pct.),tcnn,1845,0.10961915513041412,3.257444771853361
+12,wind,Upper tail of generation ($\geq$ 90th pct.),transformer,1845,0.10961915513041412,3.843794206176142
+12,wind,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),core_seq,819,0.048660210326183825,8.898400297068585
+12,wind,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),itransformer,819,0.048660210326183825,9.706959579930162
+12,wind,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),it_ens2,819,0.048660210326183825,9.679696054169627
+12,wind,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),lstm,819,0.048660210326183825,10.10555016874063
+12,wind,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),tcnn,819,0.048660210326183825,10.298596728931773
+12,wind,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),transformer,819,0.048660210326183825,10.058430228570495
+12,wind,All test samples,core_seq,16831,1.0,2.9042697314060093
+12,wind,All test samples,itransformer,16831,1.0,3.0629667368802154
+12,wind,All test samples,it_ens2,16831,1.0,3.010185981037641
+12,wind,All test samples,lstm,16831,1.0,2.9889448122544717
+12,wind,All test samples,tcnn,16831,1.0,3.2360845141940646
+12,wind,All test samples,transformer,16831,1.0,3.2705500872448234
+13,wind,Calm wind ($<3$ m/s),core_seq,5967,0.3554112811960212,0.9824565715259976
+13,wind,Calm wind ($<3$ m/s),itransformer,5967,0.3554112811960212,1.468473921219508
+13,wind,Calm wind ($<3$ m/s),it_ens2,5967,0.3554112811960212,1.4349091936040808
+13,wind,Calm wind ($<3$ m/s),lstm,5967,0.3554112811960212,1.778811271543856
+13,wind,Calm wind ($<3$ m/s),tcnn,5967,0.3554112811960212,1.4153390846870562
+13,wind,Calm wind ($<3$ m/s),transformer,5967,0.3554112811960212,1.3796570124449552
+13,wind,Extended calm ($\geq 6$ h),core_seq,3388,0.20179879683125856,1.0872908764415319
+13,wind,Extended calm ($\geq 6$ h),itransformer,3388,0.20179879683125856,1.6315494422559385
+13,wind,Extended calm ($\geq 6$ h),it_ens2,3388,0.20179879683125856,1.6013874499886125
+13,wind,Extended calm ($\geq 6$ h),lstm,3388,0.20179879683125856,2.1535640513455427
+13,wind,Extended calm ($\geq 6$ h),tcnn,3388,0.20179879683125856,1.6062477672541584
+13,wind,Extended calm ($\geq 6$ h),transformer,3388,0.20179879683125856,1.591230652950428
+13,wind,Extended calm ($\geq 12$ h),core_seq,2114,0.12591577818809935,1.220959535351506
+13,wind,Extended calm ($\geq 12$ h),itransformer,2114,0.12591577818809935,1.6800161313127588
+13,wind,Extended calm ($\geq 12$ h),it_ens2,2114,0.12591577818809935,1.6495972319885537
+13,wind,Extended calm ($\geq 12$ h),lstm,2114,0.12591577818809935,2.4145430436840765
+13,wind,Extended calm ($\geq 12$ h),tcnn,2114,0.12591577818809935,1.460728214846717
+13,wind,Extended calm ($\geq 12$ h),transformer,2114,0.12591577818809935,1.5656283608189334
+13,wind,Extended calm ($\geq 24$ h),core_seq,766,0.04562511168026684,0.3136576187831384
+13,wind,Extended calm ($\geq 24$ h),itransformer,766,0.04562511168026684,0.589881271675781
+13,wind,Extended calm ($\geq 24$ h),it_ens2,766,0.04562511168026684,0.5699642416503695
+13,wind,Extended calm ($\geq 24$ h),lstm,766,0.04562511168026684,2.9336159427960715
+13,wind,Extended calm ($\geq 24$ h),tcnn,766,0.04562511168026684,0.9552000297440424
+13,wind,Extended calm ($\geq 24$ h),transformer,766,0.04562511168026684,0.41229648998490087
+13,wind,High wind ($>$95th percentile),core_seq,1343,0.07999285246292215,6.322287850909763
+13,wind,High wind ($>$95th percentile),itransformer,1343,0.07999285246292215,9.901179869969686
+13,wind,High wind ($>$95th percentile),it_ens2,1343,0.07999285246292215,9.79422750296416
+13,wind,High wind ($>$95th percentile),lstm,1343,0.07999285246292215,10.264931784735786
+13,wind,High wind ($>$95th percentile),tcnn,1343,0.07999285246292215,11.703409530498362
+13,wind,High wind ($>$95th percentile),transformer,1343,0.07999285246292215,10.923780776836255
+13,wind,Wind ramp ($>5$ m/s in 2 h),core_seq,223,0.013282506403001966,10.919798965807315
+13,wind,Wind ramp ($>5$ m/s in 2 h),itransformer,223,0.013282506403001966,15.53239734084518
+13,wind,Wind ramp ($>5$ m/s in 2 h),it_ens2,223,0.013282506403001966,15.469436292295102
+13,wind,Wind ramp ($>5$ m/s in 2 h),lstm,223,0.013282506403001966,15.890303364506474
+13,wind,Wind ramp ($>5$ m/s in 2 h),tcnn,223,0.013282506403001966,18.31271560103805
+13,wind,Wind ramp ($>5$ m/s in 2 h),transformer,223,0.013282506403001966,16.82919219688133
+13,wind,Upper tail of generation ($\geq$ 90th pct.),core_seq,2388,0.14223598784918698,4.848282425491899
+13,wind,Upper tail of generation ($\geq$ 90th pct.),itransformer,2388,0.14223598784918698,5.332352055443658
+13,wind,Upper tail of generation ($\geq$ 90th pct.),it_ens2,2388,0.14223598784918698,5.143949389457703
+13,wind,Upper tail of generation ($\geq$ 90th pct.),lstm,2388,0.14223598784918698,5.450859113975807
+13,wind,Upper tail of generation ($\geq$ 90th pct.),tcnn,2388,0.14223598784918698,5.438569298496954
+13,wind,Upper tail of generation ($\geq$ 90th pct.),transformer,2388,0.14223598784918698,5.110437229827599
+13,wind,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),core_seq,894,0.05324915122997201,9.541232276845863
+13,wind,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),itransformer,894,0.05324915122997201,10.064470988732799
+13,wind,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),it_ens2,894,0.05324915122997201,9.992852475908068
+13,wind,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),lstm,894,0.05324915122997201,11.298563303770843
+13,wind,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),tcnn,894,0.05324915122997201,11.24507431630735
+13,wind,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),transformer,894,0.05324915122997201,10.903231302897135
+13,wind,All test samples,core_seq,16789,1.0,3.589359477714256
+13,wind,All test samples,itransformer,16789,1.0,4.447487879682471
+13,wind,All test samples,it_ens2,16789,1.0,4.386512769593133
+13,wind,All test samples,lstm,16789,1.0,4.501784178945752
+13,wind,All test samples,tcnn,16789,1.0,4.8675972002523915
+13,wind,All test samples,transformer,16789,1.0,4.618009704130667
+14,wind,Calm wind ($<3$ m/s),core_seq,1018,0.06048363139445072,3.9261881675985126
+14,wind,Calm wind ($<3$ m/s),itransformer,1018,0.06048363139445072,3.881754146681891
+14,wind,Calm wind ($<3$ m/s),it_ens2,1018,0.06048363139445072,2.8141056497891745
+14,wind,Calm wind ($<3$ m/s),lstm,1018,0.06048363139445072,2.599730590979258
+14,wind,Calm wind ($<3$ m/s),tcnn,1018,0.06048363139445072,46.46888441509671
+14,wind,Calm wind ($<3$ m/s),transformer,1018,0.06048363139445072,3.829919050137202
+14,wind,Extended calm ($\geq 6$ h),core_seq,356,0.021151446735191017,1.33724564479457
+14,wind,Extended calm ($\geq 6$ h),itransformer,356,0.021151446735191017,1.0999597402082548
+14,wind,Extended calm ($\geq 6$ h),it_ens2,356,0.021151446735191017,1.0426406024230852
+14,wind,Extended calm ($\geq 6$ h),lstm,356,0.021151446735191017,0.9283348297079405
+14,wind,Extended calm ($\geq 6$ h),tcnn,356,0.021151446735191017,2.2145582156048884
+14,wind,Extended calm ($\geq 6$ h),transformer,356,0.021151446735191017,1.0699165778027642
+14,wind,Extended calm ($\geq 12$ h),core_seq,109,0.006476145208246687,1.6493793576955795
+14,wind,Extended calm ($\geq 12$ h),itransformer,109,0.006476145208246687,1.3481357859240637
+14,wind,Extended calm ($\geq 12$ h),it_ens2,109,0.006476145208246687,1.2752358698182633
+14,wind,Extended calm ($\geq 12$ h),lstm,109,0.006476145208246687,1.0927296347088282
+14,wind,Extended calm ($\geq 12$ h),tcnn,109,0.006476145208246687,2.7841053903102875
+14,wind,Extended calm ($\geq 12$ h),transformer,109,0.006476145208246687,1.2922503054141998
+14,wind,High wind ($>$95th percentile),core_seq,2596,0.15423920147347156,3.1562420229117074
+14,wind,High wind ($>$95th percentile),itransformer,2596,0.15423920147347156,3.0133391420046487
+14,wind,High wind ($>$95th percentile),it_ens2,2596,0.15423920147347156,2.958929207589891
+14,wind,High wind ($>$95th percentile),lstm,2596,0.15423920147347156,2.795374559031593
+14,wind,High wind ($>$95th percentile),tcnn,2596,0.15423920147347156,4.946758929226134
+14,wind,High wind ($>$95th percentile),transformer,2596,0.15423920147347156,3.0843423472510447
+14,wind,Wind ramp ($>5$ m/s in 2 h),core_seq,91,0.005406690036242647,3.44027719563908
+14,wind,Wind ramp ($>5$ m/s in 2 h),itransformer,91,0.005406690036242647,3.416841725508372
+14,wind,Wind ramp ($>5$ m/s in 2 h),it_ens2,91,0.005406690036242647,3.043035169442495
+14,wind,Wind ramp ($>5$ m/s in 2 h),lstm,91,0.005406690036242647,2.988959848880768
+14,wind,Wind ramp ($>5$ m/s in 2 h),tcnn,91,0.005406690036242647,3.992777731683519
+14,wind,Wind ramp ($>5$ m/s in 2 h),transformer,91,0.005406690036242647,3.0623572568098703
+14,wind,Upper tail of generation ($\geq$ 90th pct.),core_seq,3506,0.20830610183589804,2.7130259407891173
+14,wind,Upper tail of generation ($\geq$ 90th pct.),itransformer,3506,0.20830610183589804,2.5631232394112486
+14,wind,Upper tail of generation ($\geq$ 90th pct.),it_ens2,3506,0.20830610183589804,2.4911185105641684
+14,wind,Upper tail of generation ($\geq$ 90th pct.),lstm,3506,0.20830610183589804,2.5102770990795555
+14,wind,Upper tail of generation ($\geq$ 90th pct.),tcnn,3506,0.20830610183589804,4.5283994740910005
+14,wind,Upper tail of generation ($\geq$ 90th pct.),transformer,3506,0.20830610183589804,2.7349989447328777
+14,wind,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),core_seq,636,0.037787416077476085,9.77498491605123
+14,wind,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),itransformer,636,0.037787416077476085,10.08275051911672
+14,wind,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),it_ens2,636,0.037787416077476085,9.994377692540487
+14,wind,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),lstm,636,0.037787416077476085,10.024405188030665
+14,wind,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),tcnn,636,0.037787416077476085,10.712194111612108
+14,wind,Ramp tail ($|\Delta P|$ $\geq$ 95th pct.),transformer,636,0.037787416077476085,9.961581892437406
+14,wind,All test samples,core_seq,16831,1.0,3.390174855788549
+14,wind,All test samples,itransformer,16831,1.0,3.3837363951736026
+14,wind,All test samples,it_ens2,16831,1.0,3.2201107177469463
+14,wind,All test samples,lstm,16831,1.0,3.0602915419472585
+14,wind,All test samples,tcnn,16831,1.0,12.579981486002604
+14,wind,All test samples,transformer,16831,1.0,3.2569727136029134

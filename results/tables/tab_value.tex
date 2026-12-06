@@ -1,0 +1,20 @@
+\begin{table}[!t]
+\centering
+\caption{Value of accuracy and of the bidding rule for the 14-site fleet (1141\,MW). Reserve: $1.645\,\sigma$ summed over sites (MW). Annual imbalance cost (USD million) under plain bidding, uniform quantile shading, and level-conditioned shading (prices USD~75/25 per MWh for shortfall/surplus); mean of three seeds.}
+\label{tab:value}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.12}
+\resizebox{\columnwidth}{!}{\begin{tabular}{lccccc}
+\toprule
+& & & \multicolumn{3}{c}{\cellcolor{pfnBHead}\textbf{Imbalance cost (USD M/yr)}} \\
+\textbf{Forecaster} & \textbf{nRMSE} & \textbf{Reserve} & \cellcolor{pfnBBody}\textbf{plain} & \cellcolor{pfnBBody}\textbf{uniform} & \cellcolor{pfnBBody}\textbf{level} \\
+\midrule
+Best classical model per site (validation) & 3.43 & 62.99 & 8.764 & 8.097 & 6.876 \\
+iTransformer & 3.41 & 63.14 & 8.968 & 8.179 & 6.872 \\
+Two iTransformers & 3.36 & 62.33 & 8.732 & 8.035 & 6.759 \\
+\rowcolor{pfnOurs}\textbf{PathFusionNet (ours)} & 3.28 & 61.47 & 8.722 & 7.690 & 6.586 \\
+Two PathFusionNets & 3.24 & 60.68 & 8.438 & 7.539 & 6.488 \\
+\bottomrule
+\end{tabular}}
+\end{table}

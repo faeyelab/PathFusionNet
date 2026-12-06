@@ -1,0 +1,19 @@
+\begin{table}[!t]
+\centering
+\caption{Information available at forecast time. nRMSE (\% of capacity, 14 sites, three seeds) with the measured covariates of the target interval (main protocol) and with their last measured values (ex-ante); $\Delta$: per-site relative nRMSE reduction of PathFusionNet relative to the model of the row under the ex-ante set ($p$: unadjusted Wilcoxon test across sites).}
+\label{tab:exante}
+\footnotesize
+\renewcommand{\arraystretch}{1.1}
+\resizebox{\ifdim\width>\columnwidth\columnwidth\else\width\fi}{!}{\begin{tabular}{lccc}
+\toprule
+\textbf{Model} & \textbf{Main} & \textbf{Ex-ante} & $\Delta$ ($p$), ex-ante \\
+\midrule
+\rowcolor{pfnOurs}PathFusionNet & 3.28 & 4.02 & -- \\
+iTransformer & 3.41 & 4.01 & $+0.0$\% (0.81) \\
+TimeMixer & 5.22 & 5.74 & $+9.4$\% (0.04) \\
+LSTM & 3.51 & 3.96 & $-1.5$\% (0.07) \\
+TCNN & 4.26 & 4.17 & $+3.2$\% (0.08) \\
+Transformer & 3.56 & 4.03 & $+0.4$\% (0.43) \\
+\bottomrule
+\end{tabular}}
+\end{table}

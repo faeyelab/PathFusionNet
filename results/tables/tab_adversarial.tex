@@ -1,0 +1,30 @@
+\begin{table*}[!t]
+\centering
+\caption{Robustness to adversarial inputs (chronological protocol, seed 42). White-box attacks use the gradient of each model with respect to all of its inputs; transfer attacks apply examples crafted on one model to the others that consume the same inputs, and the entry of the source model is its own white-box error. nRMSE in \% of capacity (ratio to clean); bold: best per row.}
+\label{tab:adversarial}
+\footnotesize
+\renewcommand{\arraystretch}{1.08}
+\resizebox{\textwidth}{!}{\begin{tabular}{lcccccc}
+\toprule
+\textbf{Condition} & \textbf{PathFusionNet} & \textbf{PathFusionNet+Aug} & \textbf{iTransformer} & \textbf{LSTM} & \textbf{TCNN} & \textbf{Transformer} \\
+\midrule
+Clean test period & \textbf{3.28 (1.00)} & 3.63 (1.00) & 3.40 (1.00) & 3.48 (1.00) & 4.65 (1.00) & 3.54 (1.00) \\
+\multicolumn{7}{l}{\emph{White-box FGSM ($\ell_\infty$ budget $\epsilon$, normalized inputs)}} \\
+\quad $\epsilon=0.005$ & 4.20 (1.28) & 4.17 (1.15) & 4.46 (1.31) & \textbf{4.04 (1.16)} & 4.39 (0.94) & 4.28 (1.21) \\
+\quad $\epsilon=0.01$ & 5.23 (1.59) & 4.77 (1.31) & 5.63 (1.66) & \textbf{4.64 (1.33)} & 5.20 (1.12) & 5.08 (1.43) \\
+\quad $\epsilon=0.02$ & 7.37 (2.24) & 6.06 (1.67) & 8.07 (2.37) & \textbf{5.96 (1.71)} & 6.85 (1.47) & 6.79 (1.91) \\
+\quad $\epsilon=0.05$ & 13.44 (4.09) & \textbf{10.04 (2.76)} & 14.92 (4.38) & 10.12 (2.91) & 11.50 (2.47) & 11.80 (3.33) \\
+\multicolumn{7}{l}{\emph{White-box PGD (10 steps)}} \\
+\quad $\epsilon=0.005$ & 4.21 (1.28) & 4.17 (1.15) & 4.47 (1.31) & \textbf{4.04 (1.16)} & 4.40 (0.95) & 4.28 (1.21) \\
+\quad $\epsilon=0.01$ & 5.26 (1.60) & 4.79 (1.32) & 5.66 (1.66) & \textbf{4.64 (1.33)} & 5.25 (1.13) & 5.11 (1.44) \\
+\quad $\epsilon=0.02$ & 7.58 (2.31) & 6.20 (1.71) & 8.26 (2.43) & \textbf{5.97 (1.71)} & 7.05 (1.52) & 6.91 (1.95) \\
+\quad $\epsilon=0.05$ & 15.56 (4.74) & 11.67 (3.21) & 17.15 (5.04) & \textbf{10.20 (2.93)} & 12.65 (2.72) & 12.81 (3.62) \\
+\multicolumn{7}{l}{\emph{Transfer from the LSTM (lag inputs; window-only models not applicable)}} \\
+\quad $\epsilon=0.01$ & -- & -- & -- & 4.64 (1.33) & 4.59 (0.99) & \textbf{4.46 (1.26)} \\
+\quad $\epsilon=0.05$ & -- & -- & -- & 10.20 (2.93) & 9.60 (2.06) & \textbf{9.30 (2.62)} \\
+\multicolumn{7}{l}{\emph{Transfer from iTransformer (window inputs; lag-only models not applicable)}} \\
+\quad $\epsilon=0.01$ & 4.49 (1.37) & \textbf{4.22 (1.16)} & 5.66 (1.66) & -- & -- & -- \\
+\quad $\epsilon=0.05$ & 10.76 (3.28) & \textbf{7.54 (2.08)} & 17.15 (5.04) & -- & -- & -- \\
+\bottomrule
+\end{tabular}}
+\end{table*}

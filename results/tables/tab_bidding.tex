@@ -1,0 +1,24 @@
+\begin{table}[!t]
+\centering
+\caption{Signal-conditioned bidding (seed 42; quantiles calibrated on the first half of the test period and evaluated on the second; prices USD~75/25 per MWh for shortfall/surplus). Annual imbalance cost in USD million summed over the sites of each technology; in parentheses, the reduction in \% relative to plain bidding with the same forecaster.}
+\label{tab:bidding}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.08}
+\resizebox{\ifdim\width>\columnwidth\columnwidth\else\width\fi}{!}{\begin{tabular}{lccc}
+\toprule
+\textbf{Rule} & \textbf{Solar} & \textbf{Wind} & \textbf{All} \\
+\midrule
+\rowcolor{pfnAHead}\multicolumn{4}{l}{\emph{PathFusionNet forecast}} \\
+Plain bid $b_t=\hat{y}_t$ & 3.332 & 5.241 & 8.574 \\
+Uniform shading & 3.196 (4.1) & 4.739 (9.6) & 7.935 (7.4) \\
+Shading by forecast level & 2.417 (27.5) & 4.260 (18.7) & 6.677 (22.1) \\
+Shading by $D$ & 2.779 (16.6) & 4.595 (12.3) & 7.374 (14.0) \\
+Shading by $\max_k w_k$ & 2.678 (19.6) & 4.542 (13.3) & 7.220 (15.8) \\
+\rowcolor{pfnBHead}\multicolumn{4}{l}{\emph{iTransformer forecast}} \\
+Plain bid & 3.713 & 5.460 & 9.173 \\
+Shading by forecast level & 2.547 (31.4) & 4.406 (19.3) & 6.953 (24.2) \\
+Shading by two-iTransformer spread & 3.034 (18.3) & 4.723 (13.5) & 7.757 (15.4) \\
+\bottomrule
+\end{tabular}}
+\end{table}

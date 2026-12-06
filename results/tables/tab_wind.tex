@@ -1,0 +1,31 @@
+\begin{table*}[!t]
+\centering
+\caption{Wind sites 9--14 under the chronological protocol (same layout as Table~\ref{tab:sites-1-8-combined}).}
+\label{tab:sites-9-14-combined}
+\scriptsize
+\setlength{\tabcolsep}{2.2pt}
+\renewcommand{\arraystretch}{1.08}
+\resizebox{\textwidth}{!}{\begin{tabular}{l>{\columncolor{pfnABody}}c>{\columncolor{pfnABody}}c>{\columncolor{pfnABody}}c>{\columncolor{pfnBBody}}c>{\columncolor{pfnBBody}}c>{\columncolor{pfnBBody}}c>{\columncolor{pfnABody}}c>{\columncolor{pfnABody}}c>{\columncolor{pfnABody}}c>{\columncolor{pfnBBody}}c>{\columncolor{pfnBBody}}c>{\columncolor{pfnBBody}}c>{\columncolor{pfnABody}}c>{\columncolor{pfnABody}}c>{\columncolor{pfnABody}}c>{\columncolor{pfnBBody}}c>{\columncolor{pfnBBody}}c>{\columncolor{pfnBBody}}c}
+\toprule
+\multirow{2}{*}{\textbf{Model}} & \multicolumn{3}{>{\columncolor{pfnAHead}}c}{\textbf{Site 9 (99\,MW)}} & \multicolumn{3}{>{\columncolor{pfnBHead}}c}{\textbf{Site 10 (200\,MW)}} & \multicolumn{3}{>{\columncolor{pfnAHead}}c}{\textbf{Site 11 (99\,MW)}} & \multicolumn{3}{>{\columncolor{pfnBHead}}c}{\textbf{Site 12 (66\,MW)}} & \multicolumn{3}{>{\columncolor{pfnAHead}}c}{\textbf{Site 13 (36\,MW)}} & \multicolumn{3}{>{\columncolor{pfnBHead}}c}{\textbf{Site 14 (96\,MW)}} \\
+ & nRMSE & nMAE & $R^2$ & nRMSE & nMAE & $R^2$ & nRMSE & nMAE & $R^2$ & nRMSE & nMAE & $R^2$ & nRMSE & nMAE & $R^2$ & nRMSE & nMAE & $R^2$ \\
+\midrule
+CNN & 4.85 & 2.98 & 0.9649 & 3.65 & 2.17 & 0.9819 & 3.57 & 2.13 & 0.9625 & 3.69 & 2.35 & 0.9858 & 4.86 & 2.92 & 0.9736 & 10.90 & 5.17 & 0.8851 \\
+LSTM & 4.37 & 2.66 & 0.9716 & 3.60 & 2.07 & 0.9824 & 3.18 & 1.83 & 0.9703 & 2.99 & 1.78 & 0.9907 & 4.50 & 2.44 & 0.9773 & 3.06 & 1.98 & 0.9914 \\
+LSTM--CNN & 4.27 & 2.55 & 0.9729 & 3.57 & \textbf{2.03} & 0.9827 & 3.18 & \textbf{1.81} & 0.9704 & 2.99 & \textbf{1.76} & 0.9908 & 4.41 & 2.31 & 0.9783 & \textbf{3.00} & \textbf{1.93} & \textbf{0.9917} \\
+ICB & 5.87 & 3.54 & 0.9488 & 3.72 & 2.13 & 0.9811 & 3.85 & 2.25 & 0.9565 & 3.87 & 2.38 & 0.9845 & 4.66 & 2.47 & 0.9757 & 20.88 & 12.01 & 0.5006 \\
+TCNN & 4.32 & 2.65 & 0.9722 & 3.64 & 2.14 & 0.9820 & 3.24 & 1.94 & 0.9691 & 3.24 & 2.00 & 0.9891 & 4.87 & 2.45 & 0.9734 & 12.58 & 3.40 & 0.8323 \\
+Transformer & 4.47 & 2.75 & 0.9703 & 3.57 & 2.08 & 0.9826 & 3.21 & 1.86 & 0.9698 & 3.27 & 2.09 & 0.9889 & 4.62 & 2.25 & 0.9761 & 3.26 & 2.09 & 0.9903 \\
+ETSFormer & 4.37 & 2.65 & 0.9716 & 3.56 & 2.06 & 0.9828 & 3.20 & 1.87 & 0.9699 & 3.54 & 2.24 & 0.9867 & 5.15 & 2.30 & 0.9702 & 3.17 & 2.08 & 0.9908 \\
+Informer & 4.36 & 2.69 & 0.9717 & 3.55 & 2.05 & 0.9829 & 3.19 & 1.85 & 0.9701 & 3.34 & 2.14 & 0.9884 & 4.68 & 2.29 & 0.9755 & 3.19 & 2.09 & 0.9907 \\
+xLSTM & 4.58 & 2.81 & 0.9688 & 3.62 & 2.11 & 0.9822 & 3.20 & 1.87 & 0.9700 & 3.01 & 1.80 & 0.9906 & 4.12 & 2.24 & 0.9810 & 3.04 & 1.96 & 0.9915 \\
+\midrule\multicolumn{19}{l}{\emph{Recent forecasters (compact re-implementations, same inputs as PathFusionNet)}} \\
+iTransformer & 4.20 & 2.56 & 0.9737 & 3.54 & 2.10 & 0.9829 & 3.18 & 1.88 & 0.9704 & 3.06 & 1.95 & 0.9903 & 4.45 & 2.36 & 0.9779 & 3.38 & 2.13 & 0.9895 \\
+TimeMixer & \textbf{4.17} & \textbf{2.54} & \textbf{0.9742} & 3.57 & 2.17 & 0.9826 & 3.15 & 1.89 & 0.9709 & 3.85 & 2.71 & 0.9842 & 3.72 & 2.23 & 0.9845 & 28.60 & 3.54 & 0.0233 \\
+PatchTST & 4.77 & 3.23 & 0.9661 & 3.79 & 2.53 & 0.9804 & 3.39 & 2.27 & 0.9661 & 3.59 & 2.72 & 0.9866 & 4.25 & 2.83 & 0.9796 & 3.29 & 2.47 & 0.9900 \\
+DiffTime & 5.70 & 3.86 & 0.9515 & 5.80 & 4.31 & 0.9537 & 3.96 & 2.75 & 0.9539 & 5.21 & 3.97 & 0.9718 & 4.35 & 2.64 & 0.9788 & 8.00 & 3.39 & 0.9412 \\
+\midrule
+\rowcolor{pfnOurs}\textbf{PathFusionNet (ours)} & 4.22 & 2.61 & 0.9736 & \textbf{3.47} & 2.04 & \textbf{0.9836} & \textbf{3.10} & 1.82 & \textbf{0.9718} & \textbf{2.90} & 1.87 & \textbf{0.9912} & \textbf{3.59} & \textbf{1.90} & \textbf{0.9856} & 3.39 & 2.26 & 0.9894 \\
+\bottomrule
+\end{tabular}}
+\end{table*}

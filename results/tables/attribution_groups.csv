@@ -1,0 +1,47 @@
+type,group,share
+solar,covariate at t: Air temperature  (°C),0.007545850507946715
+solar,covariate at t: Atmosphere (hpa),0.002549177751234003
+solar,covariate at t: Direct normal irradiance (W/m2),0.03548879943704007
+solar,covariate at t: Global horizontal irradiance (W/m2),0.03729629464752488
+solar,covariate at t: Relative humidity (%),0.003993945491992004
+solar,covariate at t: Total solar irradiance (W/m2),0.19125887284521553
+solar,power history: t-1,0.1986538265725838
+solar,power history: t-13 to t-48,0.16729585868676206
+solar,power history: t-2 to t-4,0.0813014131190001
+solar,power history: t-5 to t-12,0.04760573433581064
+solar,window: Air temperature  (°C),0.017823095113626754
+solar,window: Atmosphere (hpa),0.015420763806825617
+solar,window: Direct normal irradiance (W/m2),0.05808405469800227
+solar,window: Global horizontal irradiance (W/m2),0.04343342726565316
+solar,window: Relative humidity (%),0.01275599975102363
+solar,window: Total solar irradiance (W/m2),0.08685149048320935
+wind,covariate at t: Air temperature  (°C),0.009502487876968077
+wind,covariate at t: Atmosphere (hpa),0.003983242221129184
+wind,covariate at t: Relative humidity (%),0.009478004480683836
+wind,covariate at t: Wind direction at height of 10 meters (˚),0.0019694811233824353
+wind,covariate at t: Wind direction at height of 30 meters (˚),0.003661932953799104
+wind,covariate at t: Wind direction at height of 50 meters (˚),0.00329661157788023
+wind,covariate at t: Wind speed - at the height of wheel hub  (m/s),0.00984264552236116
+wind,covariate at t: Wind speed - at the height of wheel hub  (˚),0.003180375219402902
+wind,covariate at t: Wind speed - at the height of wheel hub (m/s),0.0417961926128044
+wind,covariate at t: Wind speed - at the height of wheel hub (˚),0.0014968306979371558
+wind,covariate at t: Wind speed at height of 10 meters (m/s),0.00887769972554769
+wind,covariate at t: Wind speed at height of 30 meters (m/s),0.012426774944697287
+wind,covariate at t: Wind speed at height of 50 meters (m/s),0.01705660998153026
+wind,power history: t-1,0.397232962543737
+wind,power history: t-13 to t-48,0.12904147546653486
+wind,power history: t-2 to t-4,0.11504725297487113
+wind,power history: t-5 to t-12,0.0321188975823306
+wind,window: Air temperature  (°C),0.03181992088662703
+wind,window: Atmosphere (hpa),0.008766772361223932
+wind,window: Relative humidity (%),0.02409770686804711
+wind,window: Wind direction at height of 10 meters (˚),0.018883550202311382
+wind,window: Wind direction at height of 30 meters (˚),0.01773332071012805
+wind,window: Wind direction at height of 50 meters (˚),0.016858658111304808
+wind,window: Wind speed - at the height of wheel hub  (m/s),0.012985249139053655
+wind,window: Wind speed - at the height of wheel hub  (˚),0.016702900028591715
+wind,window: Wind speed - at the height of wheel hub (m/s),0.033929067018754304
+wind,window: Wind speed - at the height of wheel hub (˚),0.01777089423385313
+wind,window: Wind speed at height of 10 meters (m/s),0.017885350762436525
+wind,window: Wind speed at height of 30 meters (m/s),0.021098391069152633
+wind,window: Wind speed at height of 50 meters (m/s),0.02609786128191947

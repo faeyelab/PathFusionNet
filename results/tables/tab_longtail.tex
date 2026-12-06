@@ -1,0 +1,31 @@
+\begin{table*}[!t]
+\centering
+\caption{Long-tail and volatile operating regimes (chronological protocol; regime thresholds from the training period; nRMSE in \% of capacity, averaged over the sites of each technology and three seeds; share = fraction of test samples in the regime). $\Delta_{\text{iT}}$: relative nRMSE reduction of PathFusionNet over iTransformer; Degr.: nRMSE of PathFusionNet in the regime divided by its nRMSE on all test samples. A site with fewer than 30 samples in a regime is left out of that row, and a row is shown only if at most two sites are left out; $n$ and share refer to the included sites.}
+\label{tab:longtail}
+\footnotesize
+\renewcommand{\arraystretch}{1.08}
+\resizebox{\textwidth}{!}{\begin{tabular}{lcccccccccc}
+\toprule
+\textbf{Regime} & \textbf{Share} & $n$ & \textbf{PathFusionNet} & \textbf{iTransformer} & \textbf{2$\times$iTransformer} & \textbf{LSTM} & \textbf{TCNN} & \textbf{Transformer} & $\Delta_{\text{iT}}$ & \textbf{Degr.} \\
+\midrule
+\multicolumn{11}{l}{\emph{Solar sites (1--8)}} \\
+Overcast days (bottom 10\% daily irradiance), daytime & 4.6\% & 6123 & \textbf{3.71} & 3.83 & 3.79 & 3.94 & 3.96 & 3.93 & $+3.1$\% & 1.18 \\
+Severely overcast days (bottom 5\%), daytime & 2.3\% & 2980 & \textbf{3.46} & 3.60 & 3.56 & 3.69 & 3.72 & 3.74 & $+3.9$\% & 1.10 \\
+Irradiance transition ($|\Delta I|>30\%$ of range in 1 h) & 3.9\% & 4834 & \textbf{6.39} & 6.46 & 6.41 & 6.77 & 6.76 & 6.68 & $+1.1$\% & 2.02 \\
+Upper tail of generation ($\geq$ 90th pct.) & 8.5\% & 10366 & \textbf{5.21} & 5.41 & 5.37 & 5.76 & 5.71 & 5.57 & $+3.6$\% & 1.65 \\
+Ramp tail ($|\Delta P|$ $\geq$ 95th pct.) & 5.5\% & 6409 & \textbf{9.72} & 9.87 & 9.83 & 10.64 & 10.25 & 10.17 & $+1.4$\% & 3.08 \\
+$\geq 2$ consecutive overcast days, daytime & 3.2\% & 3189 & \textbf{2.29} & 2.40 & 2.36 & 2.56 & 2.53 & 2.43 & $+4.5$\% & 0.73 \\
+All test samples & 100.0\% & 122506 & \textbf{3.16} & 3.24 & 3.21 & 3.43 & 3.47 & 3.43 & $+2.5$\% & 1.00 \\
+\multicolumn{11}{l}{\emph{Wind sites (9--14)}} \\
+Calm wind ($<3$ m/s) & 25.4\% & 25613 & 1.54 & 1.65 & \textbf{1.42} & 1.45 & 8.76 & 1.66 & $+6.5$\% & 0.45 \\
+Extended calm ($\geq 6$ h) & 14.6\% & 14718 & \textbf{0.95} & 1.02 & 0.96 & 1.06 & 1.21 & 1.07 & $+6.4$\% & 0.28 \\
+Extended calm ($\geq 12$ h) & 8.2\% & 8258 & 0.93 & 0.99 & \textbf{0.93} & 1.05 & 1.20 & 1.04 & $+6.0$\% & 0.27 \\
+High wind ($>$95th percentile) & 6.5\% & 6523 & \textbf{5.06} & 5.49 & 5.42 & 5.43 & 6.04 & 5.99 & $+7.8$\% & 1.47 \\
+Wind ramp ($>5$ m/s in 2 h) & 1.8\% & 1820 & \textbf{7.47} & 8.55 & 8.44 & 8.47 & 9.07 & 8.76 & $+12.6$\% & 2.17 \\
+Upper tail of generation ($\geq$ 90th pct.) & 11.4\% & 11467 & 4.74 & 4.71 & 4.64 & \textbf{4.55} & 5.02 & 4.97 & $-0.7$\% & 1.38 \\
+Ramp tail ($|\Delta P|$ $\geq$ 95th pct.) & 4.8\% & 4809 & \textbf{10.38} & 10.77 & 10.72 & 11.42 & 11.41 & 11.11 & $+3.7$\% & 3.01 \\
+Extended calm ($\geq 24$ h) & 4.9\% & 3324 & \textbf{0.51} & 0.63 & 0.58 & 1.16 & 0.73 & 0.58 & $+20.0$\% & 0.15 \\
+All test samples & 100.0\% & 100944 & \textbf{3.45} & 3.64 & 3.57 & 3.62 & 5.31 & 3.73 & $+5.2$\% & 1.00 \\
+\bottomrule
+\end{tabular}}
+\end{table*}

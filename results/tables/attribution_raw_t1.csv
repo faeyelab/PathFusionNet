@@ -1,0 +1,301 @@
+site,type,group,share
+1,solar,covariates at t (lag-input block),0.00933424199914343
+1,solar,lag 1 (most recent),0.01786036404271514
+1,solar,lags 2-4,0.006919089764279352
+1,solar,lags 5-12,0.0040225888064707475
+1,solar,lags 13-48,0.009166607300038668
+1,solar,window: Total solar irradiance (W/m2),0.0639973108274485
+1,solar,window: Direct normal irradiance (W/m2),0.04899851179093836
+1,solar,window: Global horizontal irradiance (W/m2),0.023138800693005362
+1,solar,window: Air temperature  (°C),0.022911331965159057
+1,solar,window: Atmosphere (hpa),0.02082720499568542
+1,solar,window: power history,0.526400648216545
+1,solar,covariate at t: Total solar irradiance (W/m2),0.20262186915461916
+1,solar,covariate at t: Direct normal irradiance (W/m2),0.009088075011893806
+1,solar,covariate at t: Global horizontal irradiance (W/m2),0.020415523339265575
+1,solar,covariate at t: Air temperature  (°C),0.010684471629551584
+1,solar,covariate at t: Atmosphere (hpa),0.0036133604632408024
+2,solar,covariates at t (lag-input block),0.017480468680389098
+2,solar,lag 1 (most recent),0.041208149880162324
+2,solar,lags 2-4,0.02127066999338397
+2,solar,lags 5-12,0.009561920809748981
+2,solar,lags 13-48,0.039301004180869986
+2,solar,window: Total solar irradiance (W/m2),0.07169136835173723
+2,solar,window: Direct normal irradiance (W/m2),0.07169124172177828
+2,solar,window: Global horizontal irradiance (W/m2),0.07372446862272179
+2,solar,window: Air temperature  (°C),0.021547403060557857
+2,solar,window: Atmosphere (hpa),0.015892267381131097
+2,solar,window: power history,0.45286931108553513
+2,solar,covariate at t: Total solar irradiance (W/m2),0.042576270509195456
+2,solar,covariate at t: Direct normal irradiance (W/m2),0.04428227856120471
+2,solar,covariate at t: Global horizontal irradiance (W/m2),0.06544801189047818
+2,solar,covariate at t: Air temperature  (°C),0.008155043224098964
+2,solar,covariate at t: Atmosphere (hpa),0.0033001220470069413
+3,solar,covariates at t (lag-input block),0.02015628585650188
+3,solar,lag 1 (most recent),0.060296735115419456
+3,solar,lags 2-4,0.029365108854726794
+3,solar,lags 5-12,0.015450597321361174
+3,solar,lags 13-48,0.0628939644664019
+3,solar,window: Total solar irradiance (W/m2),0.039777912284588074
+3,solar,window: Direct normal irradiance (W/m2),0.03897757861188524
+3,solar,window: Global horizontal irradiance (W/m2),0.03451690320099016
+3,solar,window: Atmosphere (hpa),0.04827336265271836
+3,solar,window: Relative humidity (%),0.019534086216416374
+3,solar,window: power history,0.5861815475049453
+3,solar,covariate at t: Total solar irradiance (W/m2),0.004242200780672026
+3,solar,covariate at t: Direct normal irradiance (W/m2),0.015474662497044791
+3,solar,covariate at t: Global horizontal irradiance (W/m2),0.01775886264475396
+3,solar,covariate at t: Atmosphere (hpa),0.00450437813398566
+3,solar,covariate at t: Relative humidity (%),0.0025958138575887997
+4,solar,covariates at t (lag-input block),0.031149724218719383
+4,solar,lag 1 (most recent),0.014828254750234802
+4,solar,lags 2-4,0.009158720544278636
+4,solar,lags 5-12,0.0091753555648122
+4,solar,lags 13-48,0.025851241934662542
+4,solar,window: Total solar irradiance (W/m2),0.07816787105618087
+4,solar,window: Direct normal irradiance (W/m2),0.05688175027555896
+4,solar,window: Global horizontal irradiance (W/m2),0.05688700264174208
+4,solar,window: Air temperature  (°C),0.016117803549071632
+4,solar,window: Atmosphere (hpa),0.013450825878451792
+4,solar,window: Relative humidity (%),0.014246130901881626
+4,solar,window: power history,0.29494337841534635
+4,solar,covariate at t: Total solar irradiance (W/m2),0.3001626885240747
+4,solar,covariate at t: Direct normal irradiance (W/m2),0.02365117752343181
+4,solar,covariate at t: Global horizontal irradiance (W/m2),0.034652369420406344
+4,solar,covariate at t: Air temperature  (°C),0.01054373063052287
+4,solar,covariate at t: Atmosphere (hpa),0.001953590771483631
+4,solar,covariate at t: Relative humidity (%),0.008178383399139745
+5,solar,covariates at t (lag-input block),0.043210007741500384
+5,solar,lag 1 (most recent),0.02129056608001516
+5,solar,lags 2-4,0.011285252171994989
+5,solar,lags 5-12,0.010072158185391668
+5,solar,lags 13-48,0.03219911010189101
+5,solar,window: Total solar irradiance (W/m2),0.04693928404487889
+5,solar,window: Direct normal irradiance (W/m2),0.03497495154045603
+5,solar,window: Global horizontal irradiance (W/m2),0.040053882405240805
+5,solar,window: Air temperature  (°C),0.02575251001291875
+5,solar,window: Atmosphere (hpa),0.021619275241830542
+5,solar,window: Relative humidity (%),0.011189539367901317
+5,solar,window: power history,0.2525334468418408
+5,solar,covariate at t: Total solar irradiance (W/m2),0.38154760064300836
+5,solar,covariate at t: Direct normal irradiance (W/m2),0.011950671579714111
+5,solar,covariate at t: Global horizontal irradiance (W/m2),0.02981560411399242
+5,solar,covariate at t: Air temperature  (°C),0.016292817743664454
+5,solar,covariate at t: Atmosphere (hpa),0.005623840538162215
+5,solar,covariate at t: Relative humidity (%),0.003649481645598106
+6,solar,covariates at t (lag-input block),0.0004373693529345539
+6,solar,lag 1 (most recent),0.00018864422979163778
+6,solar,lags 2-4,8.995863052920867e-05
+6,solar,lags 5-12,9.807611699679391e-05
+6,solar,lags 13-48,0.00042469430671090535
+6,solar,window: Total solar irradiance (W/m2),0.0656349863283726
+6,solar,window: Direct normal irradiance (W/m2),0.07281529808409043
+6,solar,window: Global horizontal irradiance (W/m2),0.06076259990135837
+6,solar,window: Air temperature  (°C),0.011742493855735768
+6,solar,window: Atmosphere (hpa),0.00041444690778314505
+6,solar,window: Relative humidity (%),0.015692626117280558
+6,solar,window: power history,0.3527801594961323
+6,solar,covariate at t: Total solar irradiance (W/m2),0.26446268615135654
+6,solar,covariate at t: Direct normal irradiance (W/m2),0.07764613199261262
+6,solar,covariate at t: Global horizontal irradiance (W/m2),0.0645038281492663
+6,solar,covariate at t: Air temperature  (°C),0.005931267836858621
+6,solar,covariate at t: Atmosphere (hpa),0.0016396675699515081
+6,solar,covariate at t: Relative humidity (%),0.004735064972238141
+7,solar,covariates at t (lag-input block),0.03998194172080345
+7,solar,lag 1 (most recent),0.023576692454153968
+7,solar,lags 2-4,0.018523570951201624
+7,solar,lags 5-12,0.013594616902417608
+7,solar,lags 13-48,0.035925914979560054
+7,solar,window: Total solar irradiance (W/m2),0.07656387825606038
+7,solar,window: Direct normal irradiance (W/m2),0.09681525864225565
+7,solar,window: Global horizontal irradiance (W/m2),0.05040421460760976
+7,solar,window: Air temperature  (°C),0.01827512388734291
+7,solar,window: Atmosphere (hpa),0.0072291659697843146
+7,solar,window: Relative humidity (%),0.023625044730877103
+7,solar,window: power history,0.2778931179503499
+7,solar,covariate at t: Total solar irradiance (W/m2),0.1789723289986808
+7,solar,covariate at t: Direct normal irradiance (W/m2),0.07935623939447164
+7,solar,covariate at t: Global horizontal irradiance (W/m2),0.03656593592258147
+7,solar,covariate at t: Air temperature  (°C),0.00753428651837971
+7,solar,covariate at t: Atmosphere (hpa),0.009887013149418207
+7,solar,covariate at t: Relative humidity (%),0.005275654964051499
+8,solar,covariates at t (lag-input block),0.006480175603294213
+8,solar,lag 1 (most recent),0.02246147999199223
+8,solar,lags 2-4,0.025436478467994354
+8,solar,lags 5-12,0.009460771764501393
+8,solar,lags 13-48,0.028967719261029156
+8,solar,window: Total solar irradiance (W/m2),0.057735541727969415
+8,solar,window: Direct normal irradiance (W/m2),0.057735593603794336
+8,solar,window: Global horizontal irradiance (W/m2),0.05773525641093234
+8,solar,window: Air temperature  (°C),0.01133092388598212
+8,solar,window: Atmosphere (hpa),0.012668072555393895
+8,solar,window: Relative humidity (%),0.009141491077722884
+8,solar,window: power history,0.6299959541125677
+8,solar,covariate at t: Total solar irradiance (W/m2),0.02292239929022012
+8,solar,covariate at t: Direct normal irradiance (W/m2),0.019686363284327376
+8,solar,covariate at t: Global horizontal irradiance (W/m2),0.020896881768207642
+8,solar,covariate at t: Air temperature  (°C),0.003253815147989315
+8,solar,covariate at t: Atmosphere (hpa),0.0012232522156672653
+8,solar,covariate at t: Relative humidity (%),0.002867829830414205
+9,wind,covariates at t (lag-input block),0.0033622843740586167
+9,wind,lag 1 (most recent),0.012673698409300294
+9,wind,lags 2-4,0.005566495700357092
+9,wind,lags 5-12,0.0013357651633391818
+9,wind,lags 13-48,0.00485433283008895
+9,wind,window: Wind speed at height of 10 meters (m/s),0.02349216083636253
+9,wind,window: Wind direction at height of 10 meters (˚),0.011345968770803334
+9,wind,window: Wind speed at height of 30 meters (m/s),0.026108667367944177
+9,wind,window: Wind direction at height of 30 meters (˚),0.012362593973609653
+9,wind,window: Wind speed at height of 50 meters (m/s),0.027049308966429684
+9,wind,window: Wind direction at height of 50 meters (˚),0.013062131769864361
+9,wind,window: Wind speed - at the height of wheel hub (m/s),0.027236045991034276
+9,wind,window: Wind speed - at the height of wheel hub (˚),0.014248350267207983
+9,wind,window: Air temperature  (°C),0.021007468083967668
+9,wind,window: Atmosphere (hpa),0.0013683071944926187
+9,wind,window: Relative humidity (%),0.025609697898446096
+9,wind,window: power history,0.6394674021357304
+9,wind,covariate at t: Wind speed at height of 10 meters (m/s),0.012801333027442689
+9,wind,covariate at t: Wind direction at height of 10 meters (˚),0.0038925540669165256
+9,wind,covariate at t: Wind speed at height of 30 meters (m/s),0.023586001655413455
+9,wind,covariate at t: Wind direction at height of 30 meters (˚),0.005700630031883641
+9,wind,covariate at t: Wind speed at height of 50 meters (m/s),0.027569929178266554
+9,wind,covariate at t: Wind direction at height of 50 meters (˚),0.005608871256545091
+9,wind,covariate at t: Wind speed - at the height of wheel hub (m/s),0.031132760062936908
+9,wind,covariate at t: Wind speed - at the height of wheel hub (˚),0.004396259479284346
+9,wind,covariate at t: Air temperature  (°C),0.006928363161910363
+9,wind,covariate at t: Atmosphere (hpa),0.00024602553531340914
+9,wind,covariate at t: Relative humidity (%),0.007986592811050118
+10,wind,covariates at t (lag-input block),0.0030484372052879917
+10,wind,lag 1 (most recent),0.02392174208247447
+10,wind,lags 2-4,0.009410923249481801
+10,wind,lags 5-12,0.0015824610338790663
+10,wind,lags 13-48,0.007583137497875593
+10,wind,window: Wind speed at height of 10 meters (m/s),0.015147932105670683
+10,wind,window: Wind direction at height of 10 meters (˚),0.017210464201282468
+10,wind,window: Wind speed at height of 30 meters (m/s),0.015044475912116013
+10,wind,window: Wind direction at height of 30 meters (˚),0.018068286660549986
+10,wind,window: Wind speed at height of 50 meters (m/s),0.01496029714218721
+10,wind,window: Wind direction at height of 50 meters (˚),0.01670563309319197
+10,wind,window: Wind speed - at the height of wheel hub  (m/s),0.015683290951887623
+10,wind,window: Wind speed - at the height of wheel hub (˚),0.017468122614781364
+10,wind,window: Air temperature  (°C),0.020429595930279102
+10,wind,window: Atmosphere (hpa),0.00646673777621799
+10,wind,window: power history,0.7580984903029182
+10,wind,covariate at t: Wind speed at height of 10 meters (m/s),0.00577034456769708
+10,wind,covariate at t: Wind direction at height of 10 meters (˚),0.001379639350336877
+10,wind,covariate at t: Wind speed at height of 30 meters (m/s),0.008078623181090244
+10,wind,covariate at t: Wind direction at height of 30 meters (˚),0.0013699911955394448
+10,wind,covariate at t: Wind speed at height of 50 meters (m/s),0.004404500988485048
+10,wind,covariate at t: Wind direction at height of 50 meters (˚),0.0015065298837538036
+10,wind,covariate at t: Wind speed - at the height of wheel hub  (m/s),0.010534355428173141
+10,wind,covariate at t: Wind speed - at the height of wheel hub (˚),0.00351672109012455
+10,wind,covariate at t: Air temperature  (°C),0.0024825291478795396
+10,wind,covariate at t: Atmosphere (hpa),0.0001267374068387621
+11,wind,covariates at t (lag-input block),0.006529725909055291
+11,wind,lag 1 (most recent),0.04002590196167907
+11,wind,lags 2-4,0.0061707359077470235
+11,wind,lags 5-12,0.003613287224469636
+11,wind,lags 13-48,0.013033685760004472
+11,wind,window: Wind speed at height of 10 meters (m/s),0.02011592571356056
+11,wind,window: Wind direction at height of 10 meters (˚),0.02209882473755653
+11,wind,window: Wind speed at height of 30 meters (m/s),0.01911490807892824
+11,wind,window: Wind direction at height of 30 meters (˚),0.025250768312052092
+11,wind,window: Wind speed at height of 50 meters (m/s),0.02162657019960271
+11,wind,window: Wind direction at height of 50 meters (˚),0.024058857882340703
+11,wind,window: Wind speed - at the height of wheel hub (m/s),0.017433022745546842
+11,wind,window: Wind speed - at the height of wheel hub (˚),0.021930970489927367
+11,wind,window: Air temperature  (°C),0.02155692964580915
+11,wind,window: Atmosphere (hpa),0.017650395941622092
+11,wind,window: Relative humidity (%),0.021222153559036606
+11,wind,window: power history,0.613831516106597
+11,wind,covariate at t: Wind speed at height of 10 meters (m/s),0.007671478877565092
+11,wind,covariate at t: Wind direction at height of 10 meters (˚),0.006251351686425296
+11,wind,covariate at t: Wind speed at height of 30 meters (m/s),0.02870377162202572
+11,wind,covariate at t: Wind direction at height of 30 meters (˚),0.0031078717334009766
+11,wind,covariate at t: Wind speed at height of 50 meters (m/s),0.015000904277682196
+11,wind,covariate at t: Wind direction at height of 50 meters (˚),0.0031597916336979486
+11,wind,covariate at t: Wind speed - at the height of wheel hub (m/s),0.006411520470776291
+11,wind,covariate at t: Wind speed - at the height of wheel hub (˚),0.005592281050494131
+11,wind,covariate at t: Air temperature  (°C),0.0030749303747152046
+11,wind,covariate at t: Atmosphere (hpa),0.002524710947208659
+11,wind,covariate at t: Relative humidity (%),0.0032372071504730955
+12,wind,covariates at t (lag-input block),0.013110909261754651
+12,wind,lag 1 (most recent),0.09354533423323168
+12,wind,lags 2-4,0.025733493725384835
+12,wind,lags 5-12,0.005406013861294175
+12,wind,lags 13-48,0.026720002969645867
+12,wind,window: Wind speed at height of 10 meters (m/s),0.020590315101524075
+12,wind,window: Wind direction at height of 10 meters (˚),0.006227921583149298
+12,wind,window: Wind speed at height of 30 meters (m/s),0.020065265211974884
+12,wind,window: Wind direction at height of 30 meters (˚),0.005969746274560286
+12,wind,window: Wind speed at height of 50 meters (m/s),0.016923452450904895
+12,wind,window: Wind direction at height of 50 meters (˚),0.01484113000377895
+12,wind,window: Wind speed - at the height of wheel hub (m/s),0.017597706323578644
+12,wind,window: Wind speed - at the height of wheel hub  (˚),0.021739862145327395
+12,wind,window: Air temperature  (°C),0.018421726642518572
+12,wind,window: Atmosphere (hpa),0.00016200090583056811
+12,wind,window: Relative humidity (%),0.004154928225315716
+12,wind,window: power history,0.6227036814447772
+12,wind,covariate at t: Wind speed at height of 10 meters (m/s),0.007174663442569595
+12,wind,covariate at t: Wind direction at height of 10 meters (˚),0.002365420131210537
+12,wind,covariate at t: Wind speed at height of 30 meters (m/s),0.013043311103180353
+12,wind,covariate at t: Wind direction at height of 30 meters (˚),0.007248734284589513
+12,wind,covariate at t: Wind speed at height of 50 meters (m/s),0.01108231762760114
+12,wind,covariate at t: Wind direction at height of 50 meters (˚),0.0038803227302712656
+12,wind,covariate at t: Wind speed - at the height of wheel hub (m/s),0.014245137678023838
+12,wind,covariate at t: Wind speed - at the height of wheel hub  (˚),0.001782681434052701
+12,wind,covariate at t: Air temperature  (°C),0.002475620072329427
+12,wind,covariate at t: Atmosphere (hpa),0.0006166197161581726
+12,wind,covariate at t: Relative humidity (%),0.0021716814154618394
+13,wind,covariates at t (lag-input block),0.03392953295143532
+13,wind,lag 1 (most recent),0.07629659651295406
+13,wind,lags 2-4,0.023131357035425116
+13,wind,lags 5-12,0.01217944675750249
+13,wind,lags 13-48,0.04032665326474455
+13,wind,window: Wind speed at height of 10 meters (m/s),0.002678792244486569
+13,wind,window: Wind direction at height of 10 meters (˚),0.032888869796311795
+13,wind,window: Wind speed at height of 30 meters (m/s),0.003061513907777645
+13,wind,window: Wind direction at height of 30 meters (˚),0.03662730001646329
+13,wind,window: Wind speed at height of 50 meters (m/s),0.03702401580084316
+13,wind,window: Wind direction at height of 50 meters (˚),0.033137272145969475
+13,wind,window: Wind speed - at the height of wheel hub (m/s),0.059244459408527156
+13,wind,window: Wind speed - at the height of wheel hub  (˚),0.019535375705019235
+13,wind,window: Air temperature  (°C),0.03756655632536035
+13,wind,window: power history,0.42808593532515754
+13,wind,covariate at t: Wind speed at height of 10 meters (m/s),0.00033255332945505246
+13,wind,covariate at t: Wind direction at height of 10 meters (˚),0.002873368597161128
+13,wind,covariate at t: Wind speed at height of 30 meters (m/s),0.0009161994309925675
+13,wind,covariate at t: Wind direction at height of 30 meters (˚),0.010791145632988414
+13,wind,covariate at t: Wind speed at height of 50 meters (m/s),0.013817643288893464
+13,wind,covariate at t: Wind direction at height of 50 meters (˚),0.005737075316191593
+13,wind,covariate at t: Wind speed - at the height of wheel hub (m/s),0.08392735272137117
+13,wind,covariate at t: Wind speed - at the height of wheel hub  (˚),0.002991936707516127
+13,wind,covariate at t: Air temperature  (°C),0.0028990477774527255
+14,wind,covariates at t (lag-input block),0.0011353337144172112
+14,wind,lag 1 (most recent),0.006634889061437769
+14,wind,lags 2-4,0.0007220869853686653
+14,wind,lags 5-12,0.0009451491406260751
+14,wind,lags 13-48,0.0027599947320100945
+14,wind,window: Wind speed at height of 10 meters (m/s),0.031535581446246574
+14,wind,window: Wind direction at height of 10 meters (˚),0.02888685165728931
+14,wind,window: Wind speed at height of 30 meters (m/s),0.029058481672745374
+14,wind,window: Wind direction at height of 30 meters (˚),0.020768730064159482
+14,wind,window: Wind speed at height of 50 meters (m/s),0.028479863727261905
+14,wind,window: Wind direction at height of 50 meters (˚),0.02348277275143815
+14,wind,window: Wind speed - at the height of wheel hub (m/s),0.028077045663300104
+14,wind,window: Wind speed - at the height of wheel hub (˚),0.023842876212047833
+14,wind,window: Air temperature  (°C),0.030734298439874894
+14,wind,window: Atmosphere (hpa),0.01861864006094695
+14,wind,window: Relative humidity (%),0.012028901373700123
+14,wind,window: power history,0.6699215128965413
+14,wind,covariate at t: Wind speed at height of 10 meters (m/s),0.0018852864283134805
+14,wind,covariate at t: Wind direction at height of 10 meters (˚),0.002128836787437685
+14,wind,covariate at t: Wind speed at height of 30 meters (m/s),0.008976407504520612
+14,wind,covariate at t: Wind direction at height of 30 meters (˚),0.0015088053123672712
+14,wind,covariate at t: Wind speed at height of 50 meters (m/s),0.008707645651304946
+14,wind,covariate at t: Wind direction at height of 50 meters (˚),0.003939500657412135
+14,wind,covariate at t: Wind speed - at the height of wheel hub (m/s),0.00894181079771103
+14,wind,covariate at t: Wind speed - at the height of wheel hub (˚),0.0019112998660955666
+14,wind,covariate at t: Air temperature  (°C),0.002112209567063886
+14,wind,covariate at t: Atmosphere (hpa),0.0013672203553920402
+14,wind,covariate at t: Relative humidity (%),0.0008879674729695007

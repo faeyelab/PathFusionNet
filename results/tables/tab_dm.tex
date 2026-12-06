@@ -1,0 +1,29 @@
+\begin{table}[!t]
+\centering
+\caption{Per-site errors in MW and Diebold--Mariano tests of PathFusionNet against iTransformer (chronological protocol; seed-averaged squared errors; Newey--West variance with a 24-h Bartlett window). Positive DM statistics favor PathFusionNet.}
+\label{tab:dm}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.08}
+\resizebox{\ifdim\width>\columnwidth\columnwidth\else\width\fi}{!}{\begin{tabular}{cccccccc}
+\toprule
+\textbf{Site} & \textbf{Cap.} & \multicolumn{2}{c}{\cellcolor{pfnAHead}\textbf{RMSE (MW)}} & \multicolumn{2}{c}{\cellcolor{pfnBHead}\textbf{MAE (MW)}} & \textbf{DM} & $p$ \\
+ & (MW) & \cellcolor{pfnABody}PFN & \cellcolor{pfnABody}iT & \cellcolor{pfnBBody}PFN & \cellcolor{pfnBBody}iT & & \\
+\midrule
+1 & 50 & 1.74 & 1.72 & 0.79 & 0.75 & -1.34 & 0.18 \\
+2 & 130 & 3.95 & 3.97 & 1.73 & 1.76 & +1.91 & 0.06 \\
+3 & 30 & 1.87 & 1.88 & 0.90 & 0.91 & +1.73 & 0.08 \\
+4 & 130 & 4.06 & 4.18 & 1.73 & 1.86 & +3.55 & $<$0.001 \\
+5 & 110 & 2.99 & 3.14 & 1.32 & 1.43 & +5.68 & $<$0.001 \\
+6 & 35 & 0.69 & 0.72 & 0.32 & 0.31 & +5.17 & $<$0.001 \\
+7 & 30 & 0.67 & 0.75 & 0.30 & 0.37 & +14.30 & $<$0.001 \\
+8 & 30 & 0.74 & 0.75 & 0.38 & 0.40 & +4.71 & $<$0.001 \\
+9 & 99 & 4.17 & 4.16 & 2.58 & 2.53 & -0.29 & 0.77 \\
+10 & 200 & 6.95 & 7.08 & 4.08 & 4.20 & +4.13 & $<$0.001 \\
+11 & 99 & 3.07 & 3.14 & 1.80 & 1.86 & +5.71 & $<$0.001 \\
+12 & 66 & 1.92 & 2.02 & 1.23 & 1.29 & +4.77 & $<$0.001 \\
+13 & 36 & 1.29 & 1.60 & 0.68 & 0.85 & +1.77 & 0.08 \\
+14 & 96 & 3.25 & 3.25 & 2.17 & 2.04 & -0.04 & 0.97 \\
+\bottomrule
+\end{tabular}}
+\end{table}

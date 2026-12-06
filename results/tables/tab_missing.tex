@@ -1,0 +1,26 @@
+\begin{table*}[!t]
+\centering
+\caption{Robustness to missing telemetry (chronological protocol, seed 42). Inputs of the test period are corrupted in the raw sensor domain, imputed by forward filling, and mapped through the unchanged scalers; no model is retrained. Entries: nRMSE in \% of capacity averaged over the 14 sites and three corruption seeds (ratio to the clean nRMSE); bold: best per row.}
+\label{tab:missing}
+\footnotesize
+\renewcommand{\arraystretch}{1.08}
+\resizebox{\textwidth}{!}{\begin{tabular}{lcccccc}
+\toprule
+\textbf{Condition} & \textbf{PathFusionNet} & \textbf{PathFusionNet+Aug} & \textbf{iTransformer} & \textbf{LSTM} & \textbf{TCNN} & \textbf{Transformer} \\
+\midrule
+Clean test period & \textbf{3.28 (1.00)} & 3.63 (1.00) & 3.40 (1.00) & 3.48 (1.00) & 4.65 (1.00) & 3.54 (1.00) \\
+\multicolumn{7}{l}{\emph{Random (MCAR) missing telemetry, forward-fill imputation}} \\
+\quad 5\% missing & \textbf{3.43 (1.05)} & 3.75 (1.03) & 3.54 (1.04) & 3.62 (1.04) & 4.78 (1.03) & 3.67 (1.04) \\
+\quad 10\% missing & \textbf{3.60 (1.09)} & 3.89 (1.07) & 3.69 (1.08) & 3.77 (1.08) & 4.92 (1.06) & 3.82 (1.08) \\
+\quad 20\% missing & \textbf{3.94 (1.20)} & 4.19 (1.15) & 4.01 (1.18) & 4.09 (1.17) & 5.24 (1.13) & 4.13 (1.17) \\
+\quad 30\% missing & \textbf{4.36 (1.33)} & 4.55 (1.25) & 4.40 (1.29) & 4.47 (1.29) & 5.62 (1.21) & 4.52 (1.27) \\
+\quad 50\% missing & 5.56 (1.69) & 5.65 (1.55) & \textbf{5.55 (1.63)} & 5.62 (1.61) & 6.71 (1.44) & 5.65 (1.59) \\
+\multicolumn{7}{l}{\emph{Block outages (1--12 h, all channels), forward-fill imputation}} \\
+\quad 5\% missing & 6.16 (1.88) & 6.38 (1.76) & 6.16 (1.81) & \textbf{6.15 (1.77)} & 7.16 (1.54) & 6.17 (1.74) \\
+\quad 10\% missing & 7.90 (2.40) & 8.06 (2.22) & 7.86 (2.31) & 7.82 (2.25) & 9.05 (1.95) & \textbf{7.81 (2.20)} \\
+\quad 20\% missing & 10.53 (3.21) & 10.66 (2.93) & 10.46 (3.07) & 10.44 (3.00) & 11.61 (2.50) & \textbf{10.41 (2.94)} \\
+\quad 30\% missing & 12.73 (3.88) & 12.82 (3.53) & 12.59 (3.70) & 12.55 (3.60) & 13.74 (2.96) & \textbf{12.50 (3.53)} \\
+\quad 50\% missing & 17.13 (5.21) & 17.19 (4.73) & 16.88 (4.96) & 16.80 (4.82) & 17.89 (3.85) & \textbf{16.68 (4.71)} \\
+\bottomrule
+\end{tabular}}
+\end{table*}

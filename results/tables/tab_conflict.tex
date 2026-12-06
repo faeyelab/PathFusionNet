@@ -1,0 +1,35 @@
+\begin{table}[!t]
+\centering
+\caption{Conflict diagnostics and label-free risk signals on the test period (seed 42; mean over the sites of each technology). AUROC: identification of the 5\% largest absolute errors; capture: share of those errors in the top decile of the signal (chance 0.10). nRMSE in \% of capacity.}
+\label{tab:conflict}
+\footnotesize
+\renewcommand{\arraystretch}{1.08}
+\resizebox{\ifdim\width>\columnwidth\columnwidth\else\width\fi}{!}{\begin{tabular}{lccc}
+\toprule
+\textbf{Quantity} & \textbf{Solar} & \textbf{Wind} & \textbf{All} \\
+\midrule
+\rowcolor{pfnAHead}\multicolumn{4}{l}{\emph{Disagreement index $D$}} \\
+\quad AUROC, worst 5\% & 0.71 & 0.69 & 0.70 \\
+\quad capture by the top decile & 0.24 & 0.28 & 0.26 \\
+\quad Spearman $\rho$ with $|e|$ & 0.45 & 0.27 & 0.37 \\
+\rowcolor{pfnAHead}\multicolumn{4}{l}{\emph{Gate concentration $\max_k w_k$}} \\
+\quad AUROC, worst 5\% & 0.57 & 0.58 & 0.57 \\
+\quad capture by the top decile & 0.20 & 0.20 & 0.20 \\
+\quad Spearman $\rho$ with $|e|$ & 0.26 & 0.24 & 0.25 \\
+\rowcolor{pfnAHead}\multicolumn{4}{l}{\emph{Spread of two iTransformers}} \\
+\quad AUROC, worst 5\% & 0.74 & 0.66 & 0.71 \\
+\quad capture by the top decile & 0.34 & 0.27 & 0.31 \\
+\quad Spearman $\rho$ with $|e|$ & 0.44 & 0.26 & 0.36 \\
+\rowcolor{pfnAHead}\multicolumn{4}{l}{\emph{Forecast level $\hat{y}_t$}} \\
+\quad AUROC, worst 5\% & 0.87 & 0.75 & 0.82 \\
+\quad capture by the top decile & 0.33 & 0.20 & 0.27 \\
+\quad Spearman $\rho$ with $|e|$ & 0.70 & 0.55 & 0.64 \\
+\rowcolor{pfnBHead}\multicolumn{4}{l}{\emph{Resolution of conflicts (top decile of $D$)}} \\
+\quad nRMSE, bottom 90\% of $D$ & 2.88 & 3.11 & 2.98 \\
+\quad nRMSE, top 10\% of $D$ & 4.85 & 5.60 & 5.17 \\
+\quad nRMSE of the best single-candidate override & 5.18 & 5.58 & 5.35 \\
+\quad nRMSE of the average override & 6.38 & 12.21 & 8.88 \\
+\quad forecast inside the range of the candidates & 0.86 & 0.95 & 0.90 \\
+\bottomrule
+\end{tabular}}
+\end{table}

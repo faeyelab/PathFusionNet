@@ -1,0 +1,15 @@
+# data (download as described in data/README.md)
+data/*
+!data/README.md
+# training and analysis outputs (runs, checkpoints, caches, figures)
+outputs/
+outputs_smoke/
+*.pth
+*.npz
+!results/tables/fig1_sample.npz
+*.tar.gz
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/

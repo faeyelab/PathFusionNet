@@ -1,0 +1,8 @@
+# versions used for every run reported in the paper (Python 3.9.12, CUDA GPUs)
+torch==2.3.0
+numpy==1.24.4
+pandas==1.5.3
+scikit-learn==1.6.1
+scipy==1.9.3
+matplotlib==3.9.4
+openpyxl==3.1.5
